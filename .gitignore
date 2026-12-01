@@ -1,0 +1,6 @@
+# Design-tool working files (screenshots, caches). The waivers stay for the record.
+.taste-skill/*
+!.taste-skill/waivers.json
+
+node_modules/
+.DS_Store

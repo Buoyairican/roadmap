@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Build a path</title>
+  <meta name="description" content="Three roadmaps from the ENSA Kénitra talk on professional certifications: Cybersecurity, AI / Data and Soft skills, with every free course and what it really costs.">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f6fa">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#060b1f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Build a path">
+  <meta property="og:description" content="Cybersecurity, AI / Data and Soft skills roadmaps, with every free course and what it really costs.">
+  <meta property="og:image" content="assets/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/doto-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="data/roadmaps.json" as="fetch" type="application/json" crossorigin>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('bap:theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top" id="top">
+    <div class="top-in">
+      <a class="brand" href="#/" aria-label="Build a path, departures board">
+        <svg class="brand-mark" viewBox="0 0 40 16" aria-hidden="true" focusable="false">
+          <path d="M3 8h34" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".35"/>
+          <circle cx="6" cy="8" r="4.2" fill="var(--cyber)"/>
+          <circle cx="20" cy="8" r="4.2" fill="var(--ai)"/>
+          <circle cx="34" cy="8" r="4.2" fill="var(--soft)"/>
+        </svg>
+        <span class="brand-word">Build a path</span>
+      </a>
+      <span class="top-title" id="top-title" aria-hidden="true"></span>
+      <div class="top-actions">
+        <button class="icon-btn" type="button" id="share-btn" aria-label="Share this page">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
+        </button>
+        <button class="icon-btn" type="button" id="theme-btn" aria-label="Switch to light theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="view" id="view" aria-busy="true">
+      <div class="skel-hero" aria-hidden="true">
+        <span class="skel skel-h1"></span>
+        <span class="skel skel-h1 short"></span>
+        <span class="skel skel-p"></span>
+        <span class="skel skel-p short"></span>
+      </div>
+      <div class="panel board skel-board" aria-hidden="true">
+        <div class="board-head"><span class="skel skel-chip"></span><span class="skel skel-chip short"></span></div>
+        <div class="skel-row"><span class="skel skel-t"></span><span class="skel skel-d"></span></div>
+        <div class="skel-row"><span class="skel skel-t"></span><span class="skel skel-d"></span></div>
+        <div class="skel-row"><span class="skel skel-t"></span><span class="skel skel-d"></span></div>
+      </div>
+      <p class="sr-only" role="status">Loading the departures board…</p>
+    </div>
+  </main>
+
+  <nav class="tabs" id="tabs" aria-label="Sections">
+    <div class="tabs-in">
+      <span class="tab-pill" id="tab-pill" aria-hidden="true"></span>
+      <a class="tab" href="#/" data-tab="board">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M21 9H3M21 15H3"/></svg>
+        <span>Board</span>
+      </a>
+      <a class="tab" href="#/cyber" data-tab="cyber" style="--tab-ink: var(--cyber-ink)">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+        <span>Cyber</span>
+      </a>
+      <a class="tab" href="#/ai" data-tab="ai" style="--tab-ink: var(--ai-ink)">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 13h4M12 18h6a2 2 0 0 1 2 2v1M12 8h8M12 9a4.17 4.17 0 0 1-3 4M16 8V5a2 2 0 0 1 2-2M6 18a4 4 0 0 1-2-7.465M6.004 5.125a4 4 0 0 0-2.526 5.77M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518"/></svg>
+        <span>AI / Data</span>
+      </a>
+      <a class="tab" href="#/soft" data-tab="soft" style="--tab-ink: var(--soft-ink)">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"/></svg>
+        <span>Soft skills</span>
+      </a>
+      <a class="tab" href="#/saved" data-tab="saved">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg>
+        <span>Saved</span>
+        <span class="tab-count" id="tab-count" hidden></span>
+      </a>
+    </div>
+  </nav>
+
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-scrim" id="sheet-scrim"></div>
+    <div class="sheet-panel" id="sheet-panel">
+      <div class="sheet-grip" id="sheet-grip"><span></span></div>
+      <button class="icon-btn sheet-close" type="button" id="sheet-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="sheet-body" id="sheet-body"></div>
+      <div class="sheet-actions" id="sheet-actions"></div>
+    </div>
+  </dialog>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">
+      <p>This page needs JavaScript to show the roadmaps. The full maps are also on <a href="https://roadmap.sh/cyber-security">roadmap.sh/cyber-security</a> and <a href="https://roadmap.sh/ai-data-scientist">roadmap.sh/ai-data-scientist</a>.</p>
+    </div>
+  </noscript>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

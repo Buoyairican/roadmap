@@ -1,0 +1,648 @@
+{
+  "checked": "1 December 2026",
+  "fares": {
+    "free":  { "label": "Free",                "long": "Free course and free credential" },
+    "exam":  { "label": "Free · paid exam",    "long": "Free training, the exam costs money" },
+    "learn": { "label": "Free · no credential", "long": "Free to learn, no credential (or it costs extra)" },
+    "part":  { "label": "Partly free",          "long": "A free start, full access is paid" },
+    "aid":   { "label": "Paid · aid available", "long": "Paid, but financial aid can make it free" },
+    "paid":  { "label": "Paid",                 "long": "A paid professional certification" }
+  },
+  "credentialTypes": [
+    { "name": "Certificate of completion", "proves": "You finished a course." },
+    { "name": "Professional certificate", "proves": "You followed a structured programme." },
+    { "name": "Industry certification", "proves": "An official exam checked your skills." },
+    { "name": "Digital badge", "proves": "Anyone can verify the achievement online." }
+  ],
+  "choose": {
+    "line": "Don't follow a trend. Choose a direction you can stay with for 18 months.",
+    "steps": [
+      { "name": "Know yourself", "text": "What do you enjoy: building, breaking, protecting or analysing? Note what you are already good at: networking, Linux, coding." },
+      { "name": "Explore first", "text": "Spend one or two weeks on free intro courses. If you lose track of time, that's your sign." },
+      { "name": "Check the market", "text": "Read 10 entry-level job posts on LinkedIn or Rekrute. Note which certifications keep coming back, and local versus remote demand." },
+      { "name": "Pick one and commit", "text": "Set a checkpoint in 3 months. Switching is allowed, just not every week." }
+    ],
+    "check": [
+      "Do I enjoy doing this, not just reading about it?",
+      "Are there real entry-level jobs for this?",
+      "Can I practise it with free resources and the laptop I have?"
+    ]
+  },
+  "myths": [
+    { "myth": "A certificate means I can do the job.", "reality": "It means you passed a test." },
+    { "myth": "More certificates make a better CV.", "reality": "One relevant certificate beats ten random ones." },
+    { "myth": "A certificate lasts forever.", "reality": "Skills fade when you don't use them." },
+    { "myth": "Free means worthless.", "reality": "What you built matters, not the price. freeCodeCamp's free Machine Learning certification asks for 5 real projects." }
+  ],
+  "afterClick": [
+    { "name": "Finish a course", "text": "Each platform gives you a certificate page with its own link." },
+    { "name": "Add it to LinkedIn", "text": "Under Licenses & certifications: the name, the issuing organisation and the credential URL. Put it next to the project where you used the skill." },
+    { "name": "Tonight: IBM SkillsBuild", "text": "One account, two badges: AI Fundamentals and Professional Skills. Sign up at home with Google or email (18+)." }
+  ],
+  "paths": [
+    {
+      "id": "cyber",
+      "name": "Cybersecurity",
+      "short": "Cyber",
+      "duration": "18 mo",
+      "durationLong": "18 months",
+      "tagline": "Foundations first. Specialize second. Never stop learning.",
+      "intro": "Cybersecurity is huge. A roadmap keeps you from tool-hopping and burning out. Pick one track, prove it with labs, and earn one professional certification.",
+      "stations": [
+        {
+          "id": "foundations",
+          "time": "M0–6",
+          "when": "Months 0 to 6",
+          "name": "Foundations",
+          "summary": "Understand how systems, networks and attacks work before you touch advanced tools.",
+          "skills": ["Linux & Windows", "Networking", "Databases", "Python & Bash", "Security concepts", "Threats & defence", "Web security", "Cryptography"],
+          "groups": [
+            { "title": "Free courses to start", "items": ["cisco-intro-cyber", "fortinet-fcf", "tryhackme-soc1", "alison-cyber"] },
+            { "title": "Paid, but aid can make them free", "items": ["google-cyber", "ibm-cyber-analyst"] }
+          ]
+        },
+        {
+          "id": "specialize",
+          "time": "M6–18",
+          "when": "Months 6 to 18",
+          "name": "Specialize",
+          "summary": "Pick one of six tracks and go deep for six to twelve months. Then add a second skill.",
+          "tracks": [
+            { "id": "soc", "area": "Defence", "name": "SOC / Blue Team", "line": "Detect and respond to attacks with SIEM, EDR and logs.", "resource": "sc-200" },
+            { "id": "pentest", "area": "Offence", "name": "Penetration testing", "line": "Hack systems ethically to find weaknesses before attackers do.", "resource": "portswigger" },
+            { "id": "grc", "area": "Policy", "name": "GRC / Audit", "line": "Write policies, manage risk, prove compliance with standards.", "resource": "ibm-cyber-fluency" },
+            { "id": "cloud", "area": "Infrastructure", "name": "Cloud security", "line": "Secure identities, configurations and workloads on AWS, Azure and GCP.", "resource": "aws-security" },
+            { "id": "appsec", "area": "Code", "name": "AppSec", "line": "Find and fix vulnerabilities in code, APIs and web apps.", "resource": "owasp-top10" },
+            { "id": "dfir", "area": "Investigation", "name": "Forensics / Malware", "line": "Investigate incidents and take malware apart.", "resource": "cyberdefenders" }
+          ],
+          "groups": [
+            { "title": "Your one paid exam, once your skills are solid", "items": ["ccst-cyber", "sc-900", "security-plus"] }
+          ]
+        },
+        {
+          "id": "expertise",
+          "time": "M18+",
+          "when": "Month 18 and after",
+          "name": "Expertise",
+          "summary": "Prove it in public, help others, keep learning.",
+          "skills": ["Portfolio", "Write-ups", "CTFs", "Job applications", "Mentoring", "Conferences"]
+        }
+      ],
+      "payLess": [
+        {
+          "name": "Coursera Financial Aid",
+          "steps": [
+            "Open the certificate's course page and choose Financial aid available.",
+            "Explain why you need it and how the course helps your career.",
+            "Wait for the answer, usually within two weeks.",
+            "Apply again for each course in the certificate."
+          ]
+        },
+        {
+          "name": "CCNA exam discount",
+          "steps": [
+            "Take the CCNA courses on Cisco Networking Academy.",
+            "Score 70% or more on your first attempt at the final exam.",
+            "Get marked complete and fill in the end-of-course feedback.",
+            "A discount voucher link appears on your NetAcad home within 48 hours."
+          ]
+        }
+      ],
+      "maps": [{ "label": "roadmap.sh/cyber-security", "url": "https://roadmap.sh/cyber-security" }]
+    },
+    {
+      "id": "ai",
+      "name": "AI / Data",
+      "short": "AI / Data",
+      "duration": "18 mo",
+      "durationLong": "18 months",
+      "tagline": "Learn, practise, prove, specialize.",
+      "intro": "You use AI every day. This line takes you from user to builder.",
+      "stat": { "text": "Big data specialists and AI and machine-learning specialists are among the three fastest-growing jobs to 2030.", "source": "World Economic Forum, Future of Jobs Report 2025" },
+      "roles": {
+        "line": "Same data, three jobs: explain it, predict it, ship it.",
+        "items": [
+          { "name": "Data analyst", "question": "What happened, and why?", "tools": "SQL, Excel or Power BI, Python (pandas)" },
+          { "name": "ML / data engineer", "question": "Can we predict it, reliably, at scale?", "tools": "Python, scikit-learn, PyTorch, data pipelines" },
+          { "name": "AI engineer", "question": "Can we ship it as a product?", "tools": "LLM APIs (Claude, Gemini, GPT), Hugging Face, RAG, agents, MCP, n8n" }
+        ]
+      },
+      "prereqs": {
+        "items": [
+          { "name": "Python", "text": "Functions, data structures, files, basic OOP" },
+          { "name": "Maths", "text": "Vectors and matrices, probability, statistics, gradients" },
+          { "name": "Data", "text": "SQL and pandas" },
+          { "name": "Tools", "text": "Git and GitHub, Jupyter or Google Colab" },
+          { "name": "English", "text": "The docs, papers and best courses are in English" }
+        ],
+        "line": "ENSA already covers part of this list: Python, probability, numerical methods."
+      },
+      "stations": [
+        {
+          "id": "foundations",
+          "time": "M0–6",
+          "when": "Months 0 to 6",
+          "name": "Foundations",
+          "summary": "One language, not five. The maths. Real data, which is always dirty.",
+          "skills": ["Python", "Vectors & probability", "Statistics", "SQL", "pandas", "Visualisation"],
+          "groups": [
+            { "title": "Free course, free credential", "items": ["kaggle-python", "kaggle-pandas", "elements-of-ai", "cisco-data-analytics", "ibm-ai-fundamentals"] }
+          ]
+        },
+        {
+          "id": "build",
+          "time": "M6–12",
+          "when": "Months 6 to 12",
+          "name": "Build",
+          "summary": "Machine learning with honest evaluation, then one project from your own field, published on GitHub.",
+          "skills": ["Regression", "Classification", "Honest evaluation", "A dataset from your field", "A GitHub README"],
+          "callout": "A model that is 99% accurate on network traffic is useless if attacks are only 1% of it. Always check what the score hides.",
+          "groups": [
+            { "title": "Free course, free credential", "items": ["kaggle-intro-ml", "fcc-ml"] }
+          ]
+        },
+        {
+          "id": "specialize",
+          "time": "M12+",
+          "when": "Month 12 and after",
+          "name": "Specialize",
+          "summary": "Credentials confirm what you practised. Then go deep in one direction.",
+          "skills": ["Data analytics", "MLOps", "Language models", "Computer vision", "AI automation"],
+          "groups": [
+            { "title": "Build with AI", "items": ["anthropic-academy", "hf-agents", "google-genai", "n8n-academy"] },
+            { "title": "Industry-validated", "items": ["oracle-oci-ai", "ms-applied-agents", "uipath"] }
+          ]
+        }
+      ],
+      "plan": {
+        "name": "Your first 4 weeks",
+        "who": "For a student who knows Python and never studied machine learning.",
+        "weeks": [
+          { "text": "pandas and data cleaning on Kaggle", "links": ["kaggle-pandas", "kaggle-data-cleaning"] },
+          { "text": "Statistics and visualisation", "links": ["kaggle-data-viz"] },
+          { "text": "Kaggle Intro to Machine Learning, about 3 hours: your first model and first certificate", "links": ["kaggle-intro-ml"] },
+          { "text": "One dataset from your field, one model, one GitHub README", "links": [] }
+        ],
+        "result": "2 or 3 free certificates and 1 real project. Certificates mark the steps; the project proves the walk."
+      },
+      "maps": [
+        { "label": "roadmap.sh/ai-data-scientist", "url": "https://roadmap.sh/ai-data-scientist" },
+        { "label": "roadmap.sh/ai-engineer", "url": "https://roadmap.sh/ai-engineer" }
+      ]
+    },
+    {
+      "id": "soft",
+      "name": "Soft skills",
+      "short": "Soft skills",
+      "duration": "Now",
+      "durationLong": "Starts today",
+      "tagline": "A course gives you the basics. Practice builds the skill.",
+      "intro": "Certificates show what you know. Soft skills show how you work with people.",
+      "five": {
+        "items": [
+          { "name": "Communication", "text": "Explain your work simply." },
+          { "name": "Teamwork", "text": "Share the work and the credit." },
+          { "name": "Staying calm", "text": "Keep your head when things break, like a network outage at 2 a.m." },
+          { "name": "Leadership", "text": "Help the group move forward." },
+          { "name": "Empathy", "text": "Understand the other person, like explaining your model to a client in their words." }
+        ],
+        "source": "The idea comes from Daniel Goleman's book Emotional Intelligence (1995)."
+      },
+      "stations": [
+        {
+          "id": "learn",
+          "time": "Now",
+          "when": "This week",
+          "name": "Learn the basics",
+          "summary": "A short free course gives you the words and the methods.",
+          "groups": [
+            { "title": "Online courses", "items": ["ibm-professional-skills", "hp-life", "cisco-stakeholders", "rice-communication"] }
+          ]
+        },
+        {
+          "id": "practise",
+          "time": "Weekly",
+          "when": "Every week",
+          "name": "Practise with people",
+          "summary": "Soft skills grow by doing: online with strangers, or here at ENSA.",
+          "groups": [
+            { "title": "Online", "items": ["soliya", "erasmus-ve", "un-volunteering"] }
+          ],
+          "local": { "title": "At ENSA", "items": ["Clubs and events", "Hackathons", "Group projects, like this talk"] },
+          "quote": {
+            "text": "Eight weeks on a call with students from six countries, talking about identity, media and religion, the things you never discuss with strangers. I came out of it listening better, speaking English without overthinking it, and comfortable disagreeing with someone politely. One of those online connections even became a real-life friendship when we later met in Morocco.",
+            "by": "A friend, Al Akhawayn University"
+          }
+        },
+        {
+          "id": "show",
+          "time": "Always",
+          "when": "On every CV",
+          "name": "Show it",
+          "summary": "Put each badge next to the project where you used the skill, and keep one real story per skill for interviews.",
+          "skills": ["Badge on LinkedIn", "Project next to it", "One story per skill"]
+        }
+      ],
+      "famous": {
+        "items": [
+          { "name": "Harvey Specter", "from": "Suits, TV series", "skill": "Persuasion and confidence", "text": "He wins by convincing people, not just by knowing the law." },
+          { "name": "Tony Stark", "from": "Iron Man films", "skill": "Teamwork and leadership", "text": "A genius who had to learn to work with a team." },
+          { "name": "Barack Obama", "from": "Former U.S. President", "skill": "Communication and calm", "text": "Known for speeches that connect with people, and for staying calm under pressure." },
+          { "name": "Chris Gardner", "from": "The Pursuit of Happyness, a true story", "skill": "Resilience under pressure", "text": "Homeless with his son during an unpaid internship, he kept going and won the job." },
+          { "name": "Matthew McConaughey", "from": "Actor, author of Greenlights", "skill": "Self-awareness and storytelling", "text": "He turns setbacks into lessons he can explain to anyone." }
+        ],
+        "line": "We don't remember people for the certificates they took. We remember them for how they handle pressure and other people."
+      }
+    }
+  ],
+  "resources": {
+    "cisco-intro-cyber": {
+      "provider": "Cisco Networking Academy",
+      "title": "Introduction to Cybersecurity",
+      "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+      "fare": "free",
+      "time": "About 6 hours",
+      "learn": ["Cyber threats", "How attacks work", "Protecting your own data", "Protecting an organisation"],
+      "earn": "Finish the modules and the final quiz: a Cisco badge on Credly.",
+      "bestFor": "Your very first course. No prerequisites."
+    },
+    "fortinet-fcf": {
+      "provider": "Fortinet Training Institute",
+      "title": "Fortinet Certified Fundamentals in Cybersecurity",
+      "url": "https://training.fortinet.com/course/index.php/Certification:FCF_Cybersecurity",
+      "fare": "free",
+      "time": "A few days, self-paced",
+      "learn": ["Threat landscape", "Security basics", "Network security", "Cloud basics"],
+      "earn": "Complete the courses, then pass the FCF exam online. The badge is issued on Credly.",
+      "bestFor": "A vendor badge that recruiters recognise, early in your path.",
+      "note": "This replaced Fortinet's NSE 1, 2 and 3. The exam was listed as free in 2026; check before you book."
+    },
+    "tryhackme-soc1": {
+      "provider": "TryHackMe",
+      "title": "SOC Level 1",
+      "url": "https://tryhackme.com/path/outline/soclevel1",
+      "fare": "part",
+      "time": "4 to 8 weeks",
+      "learn": ["SOC tools", "SIEM", "Endpoint security", "Incident handling"],
+      "earn": "Complete the path for a certificate of completion.",
+      "bestFor": "Hands-on blue-team practice in your browser.",
+      "note": "A few intro rooms are free. The full path and its certificate need Premium; students get a discount."
+    },
+    "alison-cyber": {
+      "provider": "Alison",
+      "title": "Cybersecurity Fundamentals",
+      "url": "https://alison.com/course/toolkit-for-cybersecurity-professionals-cybersecurity-fundamentals",
+      "fare": "learn",
+      "time": "3 to 4 hours",
+      "learn": ["Core principles", "Common business threats", "Basic frameworks"],
+      "earn": "Score 70% on the final assessment.",
+      "bestFor": "A short refresher before a longer course.",
+      "note": "Studying is free; the certificate is a paid option."
+    },
+    "google-cyber": {
+      "provider": "Google on Coursera",
+      "title": "Google Cybersecurity Professional Certificate",
+      "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+      "fare": "aid",
+      "learn": ["Security frameworks", "Linux and SQL", "Python for security", "SIEM tools"],
+      "earn": "Finish every course in the certificate.",
+      "bestFor": "A structured start. Meriem and Aymen both finished this one.",
+      "note": "Apply for Coursera Financial Aid on each course; the answer usually takes about two weeks."
+    },
+    "ibm-cyber-analyst": {
+      "provider": "IBM on Coursera",
+      "title": "IBM Cybersecurity Analyst Professional Certificate",
+      "url": "https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst",
+      "fare": "aid",
+      "learn": ["Security operations", "Network security", "Incident response", "Threat intelligence"],
+      "earn": "Finish every course in the certificate.",
+      "bestFor": "Students heading towards SOC analyst jobs.",
+      "note": "Financial Aid works the same way as for Google's certificate."
+    },
+    "sc-200": {
+      "provider": "Microsoft Learn",
+      "title": "Security Operations Analyst (SC-200)",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/",
+      "fare": "exam",
+      "learn": ["Microsoft Sentinel", "Defender XDR", "KQL", "Threat detection", "Incident response", "Threat hunting"],
+      "earn": "Pass the SC-200 exam, which is paid. The learning paths are free.",
+      "bestFor": "Students aiming for SOC analyst roles.",
+      "note": "The free learning paths do not award SC-200 on their own."
+    },
+    "portswigger": {
+      "provider": "PortSwigger",
+      "title": "Web Security Academy",
+      "url": "https://portswigger.net/web-security",
+      "fare": "learn",
+      "learn": ["Burp Suite", "SQL injection", "XSS", "SSRF", "Authentication", "Access control", "API security"],
+      "earn": "There is no certificate for the labs themselves. PortSwigger's BSCP certification is separate and paid.",
+      "bestFor": "Practical offensive skills through guided labs.",
+      "note": "Every lab is free and runs in the browser."
+    },
+    "ibm-cyber-fluency": {
+      "provider": "IBM SkillsBuild",
+      "title": "Cybersecurity Fluency Pathway",
+      "url": "https://skillsbuild.org/college-students/course-catalog/cybersecurity-fluency-pathway",
+      "fare": "free",
+      "time": "About 54 hours",
+      "learn": ["Security principles", "Risk", "Governance", "Controls", "Frameworks", "Compliance"],
+      "earn": "IBM digital badges on Credly when you pass the assessments.",
+      "bestFor": "Governance, risk, compliance and audit."
+    },
+    "aws-security": {
+      "provider": "AWS Skill Builder",
+      "title": "Security Learning Plan",
+      "url": "https://aws.amazon.com/training/learn-about/security/",
+      "fare": "learn",
+      "learn": ["IAM", "Authentication", "Authorization", "AWS security services", "Workload security", "Governance"],
+      "earn": "Training is free. Badges depend on the activity; AWS certification exams are paid.",
+      "bestFor": "Moving from general security into cloud infrastructure.",
+      "note": "Don't count the whole plan as a free certification."
+    },
+    "owasp-top10": {
+      "provider": "OWASP Foundation",
+      "title": "OWASP Top 10",
+      "url": "https://owasp.org/www-project-top-ten/",
+      "fare": "learn",
+      "learn": ["Access control", "Injection", "Insecure design", "Security misconfiguration"],
+      "earn": "No credential. It is the reference list every AppSec interview expects you to know.",
+      "bestFor": "Learning what to look for in code and APIs.",
+      "note": "Practise each item in PortSwigger's free labs."
+    },
+    "cyberdefenders": {
+      "provider": "CyberDefenders",
+      "title": "Blue team and DFIR labs",
+      "url": "https://cyberdefenders.org/",
+      "fare": "part",
+      "learn": ["Windows forensics", "Memory analysis", "Network forensics (PCAP)", "Malware investigation", "Incident response"],
+      "earn": "The labs are practice and give no certificate. Its CCD certification is separate and paid.",
+      "bestFor": "Investigating compromised systems with real evidence.",
+      "note": "Many labs are free; a paid plan opens the rest."
+    },
+    "ccst-cyber": {
+      "provider": "Cisco",
+      "title": "CCST Cybersecurity (100-160)",
+      "url": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-cybersecurity.html",
+      "fare": "exam",
+      "cost": "US$125",
+      "learn": ["Security principles", "Network security", "Endpoint security", "Vulnerability assessment", "Incident handling"],
+      "earn": "Pass a 50-minute exam, US$125 plus tax. Free preparation: NetAcad's Junior Cybersecurity Analyst path.",
+      "bestFor": "Your first paid exam. It is also offered in French and Arabic.",
+      "note": "Prices vary by country."
+    },
+    "sc-900": {
+      "provider": "Microsoft",
+      "title": "Security, Compliance and Identity Fundamentals (SC-900)",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
+      "fare": "exam",
+      "cost": "About US$99",
+      "learn": ["Security concepts", "Microsoft Entra ID", "Microsoft security tools", "Compliance"],
+      "earn": "Pass the SC-900 exam, about US$99. The learning path is free.",
+      "bestFor": "A short, low-cost fundamentals exam.",
+      "note": "Prices vary by country."
+    },
+    "security-plus": {
+      "provider": "CompTIA",
+      "title": "Security+",
+      "url": "https://www.comptia.org/certifications/security",
+      "fare": "paid",
+      "cost": "US$400+",
+      "learn": ["Threats and vulnerabilities", "Security architecture", "Security operations", "Governance"],
+      "earn": "Pass the exam. Plan it later in your path.",
+      "bestFor": "A vendor-neutral certification that job posts often ask for.",
+      "note": "Expensive. Take it once your skills are solid."
+    },
+    "kaggle-python": {
+      "provider": "Kaggle Learn",
+      "title": "Python",
+      "url": "https://www.kaggle.com/learn/python",
+      "fare": "free",
+      "time": "About 5 hours",
+      "learn": ["Functions", "Booleans and conditionals", "Lists and loops", "Strings and dictionaries", "Libraries"],
+      "earn": "Finish the exercises for a Kaggle certificate.",
+      "bestFor": "Refreshing your Python for data work.",
+      "note": "Sign in with Google to skip the email code."
+    },
+    "kaggle-pandas": {
+      "provider": "Kaggle Learn",
+      "title": "Pandas",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "fare": "free",
+      "time": "About 4 hours",
+      "learn": ["Reading data", "Indexing", "Summary functions", "Grouping and sorting", "Missing values"],
+      "earn": "Finish the exercises for a Kaggle certificate.",
+      "bestFor": "Handling real tables of data."
+    },
+    "kaggle-data-cleaning": {
+      "provider": "Kaggle Learn",
+      "title": "Data Cleaning",
+      "url": "https://www.kaggle.com/learn/data-cleaning",
+      "fare": "free",
+      "learn": ["Missing values", "Scaling and normalisation", "Parsing dates", "Character encodings", "Inconsistent entries"],
+      "earn": "Finish the exercises for a Kaggle certificate.",
+      "bestFor": "The part of the job nobody shows you: messy data."
+    },
+    "kaggle-data-viz": {
+      "provider": "Kaggle Learn",
+      "title": "Data Visualization",
+      "url": "https://www.kaggle.com/learn/data-visualization",
+      "fare": "free",
+      "learn": ["Line charts", "Bar charts and heatmaps", "Scatter plots", "Distributions", "Choosing a chart"],
+      "earn": "Finish the exercises for a Kaggle certificate.",
+      "bestFor": "Seeing your data before you model it."
+    },
+    "kaggle-intro-ml": {
+      "provider": "Kaggle Learn",
+      "title": "Intro to Machine Learning",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "fare": "free",
+      "time": "About 3 hours",
+      "learn": ["How models work", "Your first model", "Model validation", "Underfitting and overfitting", "Random forests"],
+      "earn": "Finish the exercises for a Kaggle certificate.",
+      "bestFor": "Your first model, in one evening.",
+      "note": "Sign in with Google to skip the email code. Kaggle only asks for phone verification for GPUs and competitions."
+    },
+    "elements-of-ai": {
+      "provider": "University of Helsinki",
+      "title": "Elements of AI",
+      "url": "https://www.elementsofai.com/",
+      "fare": "free",
+      "learn": ["What AI is", "Problem solving", "AI in the real world", "Machine learning", "Neural networks", "Implications"],
+      "earn": "Complete the exercises for a certificate from the University of Helsinki.",
+      "bestFor": "Understanding AI without heavy maths.",
+      "note": "French and Arabic versions exist."
+    },
+    "cisco-data-analytics": {
+      "provider": "Cisco Networking Academy",
+      "title": "Data Analytics Essentials",
+      "url": "https://www.netacad.com/courses/data-analytics-essentials",
+      "fare": "free",
+      "time": "About 30 hours",
+      "learn": ["Spreadsheets", "SQL", "Tableau", "An analytics portfolio"],
+      "earn": "Score 70% on the final exam for a Cisco badge on Credly.",
+      "bestFor": "Data analyst foundations.",
+      "note": "Its short sibling, Introduction to Data Science, takes about 6 hours."
+    },
+    "ibm-ai-fundamentals": {
+      "provider": "IBM SkillsBuild",
+      "title": "Artificial Intelligence Fundamentals",
+      "url": "https://skillsbuild.org/college-students/course-catalog/artificial-intelligence-fundamentals",
+      "fare": "free",
+      "time": "10+ hours",
+      "learn": ["AI concepts", "Natural language processing", "Computer vision", "Machine learning", "AI ethics"],
+      "earn": "Pass the quizzes and the final assessment for an IBM badge on Credly.",
+      "bestFor": "A broad overview with a badge recruiters can check.",
+      "note": "Also offered in Arabic. Sign up with Google or email (18+)."
+    },
+    "fcc-ml": {
+      "provider": "freeCodeCamp",
+      "title": "Machine Learning with Python",
+      "url": "https://www.freecodecamp.org/learn/machine-learning-with-python/",
+      "fare": "free",
+      "learn": ["TensorFlow", "Neural networks", "Image classification", "Recommendation with KNN", "Text classification"],
+      "earn": "Build the 5 required projects for the certification.",
+      "bestFor": "Proving skill with five real projects.",
+      "note": "Free, and still demanding: free does not mean worthless."
+    },
+    "anthropic-academy": {
+      "provider": "Anthropic Academy",
+      "title": "AI Fluency for students",
+      "url": "https://anthropic.skilljar.com/ai-fluency-for-students",
+      "more": { "label": "Claude 101, Building with the Claude API, Introduction to MCP", "url": "https://anthropic.skilljar.com/" },
+      "fare": "free",
+      "learn": ["Working well with AI", "Claude basics", "The Claude API", "Model Context Protocol"],
+      "earn": "A certificate of completion for each course.",
+      "bestFor": "Start with AI Fluency for students. A free course account is all you need; no Claude account."
+    },
+    "hf-agents": {
+      "provider": "Hugging Face",
+      "title": "Agents Course",
+      "url": "https://huggingface.co/learn/agents-course",
+      "more": { "label": "MCP Course", "url": "https://huggingface.co/learn/mcp-course" },
+      "fare": "free",
+      "learn": ["What agents are", "Tools and actions", "Agent frameworks", "MCP"],
+      "earn": "Unit 1 and 80% on its quiz: the fundamentals certificate. A working agent: the full certificate.",
+      "bestFor": "Building agents with open models."
+    },
+    "google-genai": {
+      "provider": "Google Cloud Skills Boost",
+      "title": "Introduction to Generative AI",
+      "url": "https://www.cloudskillsboost.google/course_templates/536",
+      "fare": "free",
+      "time": "45 minutes",
+      "learn": ["What generative AI is", "How it works", "Model types", "Applications"],
+      "earn": "Complete the course for a completion badge.",
+      "bestFor": "A quick, clear overview."
+    },
+    "n8n-academy": {
+      "provider": "n8n",
+      "title": "n8n Academy",
+      "url": "https://n8n.io/education/",
+      "fare": "free",
+      "learn": ["Your first workflow", "Connecting apps", "Calling APIs", "AI in workflows"],
+      "earn": "Pass each course's final exam for a certificate and a verifiable badge.",
+      "bestFor": "AI automation without heavy code."
+    },
+    "oracle-oci-ai": {
+      "provider": "Oracle",
+      "title": "OCI AI Foundations Associate",
+      "url": "https://learn.oracle.com/ols/learning-path/become-a-oci-ai-foundations-associate-2025/118071/147781",
+      "fare": "free",
+      "learn": ["AI and ML basics", "Deep learning", "Generative AI and LLMs", "OCI AI services"],
+      "earn": "A free course and a free online exam on Oracle MyLearn.",
+      "bestFor": "An industry certification at zero cost.",
+      "note": "Oracle's Agentic AI Foundations exam has also been free. Check which exam version is current."
+    },
+    "ms-applied-agents": {
+      "provider": "Microsoft Applied Skills",
+      "title": "Get started developing agents in Microsoft Foundry",
+      "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-developing-agents-in-microsoft-foundry/",
+      "fare": "free",
+      "learn": ["The Microsoft Foundry portal", "Deploying a model", "Creating an agent"],
+      "earn": "Pass a hands-on assessment graded in a live lab.",
+      "bestFor": "Proving you can build an agent in a live lab.",
+      "note": "Free Microsoft Learn modules prepare you for it."
+    },
+    "uipath": {
+      "provider": "UiPath Academy",
+      "title": "Automation and agentic AI training",
+      "url": "https://academy.uipath.com/",
+      "fare": "exam",
+      "learn": ["RPA basics", "UiPath Studio", "Agentic automation"],
+      "earn": "The training is free. Exams are paid unless a free voucher round is open.",
+      "bestFor": "Automation and AI agents inside companies.",
+      "note": "UiPath's Community Certification Framework gave free exam vouchers in rounds. The last one closed in February 2026; watch for the next."
+    },
+    "ibm-professional-skills": {
+      "provider": "IBM SkillsBuild",
+      "title": "Professional Skills",
+      "url": "https://skillsbuild.org/",
+      "fare": "free",
+      "learn": ["Teamwork", "Presenting", "Problem solving"],
+      "earn": "Complete the course for a free IBM badge.",
+      "bestFor": "One account for this badge and AI Fundamentals.",
+      "note": "Search Professional Skills in the SkillsBuild catalogue."
+    },
+    "hp-life": {
+      "provider": "HP LIFE",
+      "title": "Free business and personal skills courses",
+      "url": "https://www.life-global.org/",
+      "fare": "free",
+      "learn": ["Communication", "Personal development", "Digital skills", "Entrepreneurship"],
+      "earn": "Finish a course and its short survey for a free certificate in the course's language.",
+      "bestFor": "Learning in French or Arabic.",
+      "note": "All 32 courses exist in Arabic, French and English, among other languages."
+    },
+    "cisco-stakeholders": {
+      "provider": "Cisco Networking Academy",
+      "title": "Engaging Stakeholders for Success",
+      "url": "https://www.credly.com/org/cisco/badge/engaging-stakeholders-for-success",
+      "fare": "free",
+      "time": "About 3 hours",
+      "learn": ["Finding your stakeholders", "Prioritising them", "Working with clients, managers and users"],
+      "earn": "Complete the course for a Cisco badge on Credly.",
+      "bestFor": "IT students who will work with clients and users.",
+      "note": "This link shows the badge. Find the course in the NetAcad catalogue."
+    },
+    "rice-communication": {
+      "provider": "Rice University on Coursera",
+      "title": "Communication Skills for Engineers",
+      "url": "https://www.coursera.org/specializations/leadership-communication-engineers",
+      "fare": "aid",
+      "learn": ["Presenting", "Talking with people", "Writing"],
+      "earn": "Finish the three courses for a certificate from Rice University.",
+      "bestFor": "Built for engineers.",
+      "note": "The certificate is paid. Coursera Financial Aid can cover it."
+    },
+    "soliya": {
+      "provider": "Soliya",
+      "title": "Global Circles",
+      "url": "https://www.soliya.net/global-circles",
+      "tag": "Apply for a round",
+      "learn": ["Facilitated online dialogue", "Students from many countries", "Listening and disagreeing politely"],
+      "earn": "Join a round of small online groups led by trained facilitators.",
+      "bestFor": "Speaking English without overthinking it.",
+      "note": "Check the site for the next round and its age rule."
+    },
+    "erasmus-ve": {
+      "provider": "European Union",
+      "title": "Erasmus+ Virtual Exchange",
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/virtual-exchanges",
+      "tag": "Through your school",
+      "learn": ["Online exchanges between students in Europe and partner countries", "Intercultural teamwork"],
+      "earn": "Universities and organisations run the projects; students join as participants.",
+      "bestFor": "Working with other cultures without travelling.",
+      "note": "Morocco is in the South Mediterranean region. Ask ENSA's international relations office whether a project is open to you."
+    },
+    "un-volunteering": {
+      "provider": "UN Volunteers",
+      "title": "Online Volunteering",
+      "url": "https://www.unv.org/become-online-volunteer",
+      "tag": "Free · 18+",
+      "learn": ["Real tasks for UN partners", "Remote teamwork", "Assignments of up to 12 weeks"],
+      "earn": "Apply to assignments on the Unified Volunteering Platform.",
+      "bestFor": "Real responsibility, from your laptop.",
+      "note": "Unpaid, open from 18."
+    }
+  }
+}

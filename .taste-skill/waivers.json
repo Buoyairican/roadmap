@@ -1,0 +1,7 @@
+[
+  { "check": "hidden-content", "target": "div#myth-0", "reason": "Interactive disclosure: the reality is revealed by a button with aria-expanded, by design (Tap one to see the reality). It is not a scroll reveal." },
+  { "check": "hidden-content", "target": "div#myth-2", "reason": "Interactive disclosure: the reality is revealed by a button with aria-expanded, by design. It is not a scroll reveal." },
+  { "check": "copy-headline", "target": "h1#page-h1", "reason": "The h1 is the talk's own tagline, a brand commitment in PRODUCT.md; the line under it names the roadmaps, the place and the course count." },
+  { "check": "cta", "target": "div#view > section.hero", "reason": "The departures board right under the h1 is the primary action: each row opens a roadmap. A separate button would duplicate it." },
+  { "check": "stagger", "target": "ul.fares", "reason": "Every fare chip starts on the same left edge; the measured offset is the chip's own leading status dot." }
+]
