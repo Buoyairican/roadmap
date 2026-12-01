@@ -351,7 +351,7 @@
 
     if (!calm() && !session.get('bap:lit')) {
       session.set('bap:lit', '1');
-      $$('.led', view).forEach(function (el, i) { ledWipe(el, 280 + i * 120); });
+      $$('.led', view).forEach(function (el, i) { ledWipe(el, 200 + i * 100); });
     }
 
     var checks = $$('[data-check]', view);
@@ -370,14 +370,18 @@
     checks.forEach(function (c) { c.addEventListener('change', onCheck); });
   }
 
-  /* A dot-matrix sign lights up column by column: one step per character cell. */
+  /* A dot-matrix sign lights up column by column. The name is on screen from the
+     first frame as unlit dots, so it is always readable; the lit copy wipes over it. */
   function ledWipe(el, delay) {
-    if (!el.animate) return;
     var cells = Math.max(1, el.textContent.length);
-    el.animate(
-      [{ clipPath: 'inset(-2px 100% -2px 0)' }, { clipPath: 'inset(-2px 0 -2px 0)' }],
-      { duration: cells * 42, delay: delay, easing: 'steps(' + cells + ', end)', fill: 'backwards' }
-    );
+    el.setAttribute('data-text', el.textContent);
+    el.style.setProperty('--led-n', String(cells));
+    el.style.setProperty('--led-ms', (cells * 36) + 'ms');
+    el.style.setProperty('--led-delay', delay + 'ms');
+    el.classList.add('lighting');
+    var done = function () { el.classList.remove('lighting'); };
+    el.addEventListener('animationend', done, { once: true });
+    setTimeout(done, delay + cells * 36 + 400);
   }
 
   /* ---------- Path (timetable) ---------- */

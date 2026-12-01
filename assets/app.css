@@ -461,7 +461,17 @@ h1[tabindex="-1"]:focus-visible, h2[tabindex="-1"]:focus-visible { outline: none
 }
 
 /* Destination names light up column by column on the first board view (see ledWipe in app.js). */
-.led { display: inline-block; }
+.led { display: inline-block; position: relative; }
+.led.lighting { color: color-mix(in srgb, var(--line) 34%, var(--panel)); }
+.led.lighting::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  color: var(--line);
+  clip-path: inset(-2px 100% -2px 0);
+  animation: led-wipe var(--led-ms, 400ms) steps(var(--led-n, 10), end) var(--led-delay, 0ms) forwards;
+}
+@keyframes led-wipe { to { clip-path: inset(-2px 0 -2px 0); } }
 
 /* ---------- Line header (platform sign) ---------- */
 .line-head {
