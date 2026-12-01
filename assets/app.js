@@ -240,6 +240,7 @@
       (s.groups || []).forEach(function (g) { g.items.forEach(function (id) { seen[id] = 1; }); });
       (s.tracks || []).forEach(function (t) { seen[t.resource] = 1; });
     });
+    if (p.plan) p.plan.weeks.forEach(function (w) { w.links.forEach(function (id) { seen[id] = 1; }); });
     return Object.keys(seen).length;
   }
   function lineStyle(id) { return '--line: var(--' + id + '); --line-ink: var(--' + id + '-ink)'; }
