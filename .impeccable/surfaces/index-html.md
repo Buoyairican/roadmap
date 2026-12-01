@@ -16,7 +16,7 @@ Constraints: English, static files, Netlify or Vercel, 320px up, light and dark.
 
 THESIS: A path is a line with stations, not a pile of links. The site is a station departures board that opens into timetables. It refuses the category default of a gradient hero over a grid of course cards.
 
-OWN-WORLD: Night board: deep navy ground, dot-matrix destination names lit in each line's colour (coral Cyber, amber AI / Data, mint Soft skills), tabular times, thin rules between rows. Day: the printed timetable leaflet, white paper, the same line colours as printed rules and markers. Fare chips name what is free.
+OWN-WORLD: Night board: deep navy ground, dot-matrix destination names lit in each line's colour (coral Cyber, amber AI / Data, aqua Soft skills), tabular times, thin rules between rows. Day: the printed timetable leaflet, white paper, the same line colours as printed rules and markers. Fare chips name what is free.
 
 STORY: The student sees three departures, picks a line, reads its stations (stages) in order, opens a course sheet that says exactly what is free, saves it to Saved, and leaves with a first step. Amended at build: the tab is named Saved, not My tickets, because a bottom-bar label must read at a glance (PRODUCT.md principle 3); the ticket idea stays in the world, not in the navigation.
 

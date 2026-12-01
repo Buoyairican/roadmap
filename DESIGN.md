@@ -298,7 +298,7 @@ Density is phone-first and calm. One 680px reading column, 56px between sections
 The world was chosen against the category default of a gradient hero over a grid of course cards. Courses are services on a timetable, listed in stage order, never a card grid as page structure.
 
 **Key Characteristics:**
-- One lit sign per screen (the departures board, a line's platform sign, or the "Next line" sign), dark navy in both themes.
+- The lit sign is the only dark object on paper (the departures board, a line's platform sign, the "Next line" sign), navy in both themes.
 - Three line colours from the talk deck, each with a lit value for the sign and a printed ink value for paper.
 - Doto dot-matrix lettering on the sign only; Manrope for everything a student reads.
 - Flat paper surfaces separated by 1px rules; elevation reserved for the sign, the sheet and the toast.
@@ -313,7 +313,7 @@ Three lit line colours from the talk deck over a navy-and-paper neutral set, wit
 The line trio. Each line owns two values: a lit colour for the sign and for fills, and a printed ink for text on paper. They rank equally; none is the "brand" colour.
 - **Signal Coral** (#ff7a85): the Cybersecurity line, lit. Destination name on the board, platform sign, rail fill, station dots once passed, the primary button inside a Cyber sheet. Its printed ink is **Timetable Red** (#c22f45 by day, #ff8f99 by night): the active Cyber tab, group headings in the Cyber timetable, and the strike through a corrected myth.
 - **Signal Amber** (#ffc857): the AI / Data line, lit, and the board clock. Printed ink **Timetable Ochre** (#875800 by day, #ffd27a by night).
-- **Signal Aqua** (#5ce1e6): the Soft skills line, lit. Printed ink **Timetable Teal** (#00727a by day, #74e6ea by night). (The direction contract called this line mint; the build landed on aqua, and the build is the record.)
+- **Signal Aqua** (#5ce1e6): the Soft skills line, lit. Printed ink **Timetable Teal** (#00727a by day, #74e6ea by night).
 
 ### Secondary
 The board panel: a lit sign that does not change with the theme.
@@ -337,7 +337,7 @@ The board panel: a lit sign that does not change with the theme.
 - **Signal Blue** (#2c4bd6 / #9db0ff): focus ring and caret only; the night value also rings focus on the panel in both themes. **Selection** is the same blue at 18% (28% at night). **Scrim** dims the page under the sheet (42% / 62% navy-black).
 
 ### Named Rules
-**The Lit and Printed Rule.** A line colour has two values. The lit value lives on the navy sign and as fills (dots, rails, the tab pill's line, the primary button behind navy text). Text and labels on paper always use the printed ink. Lit colour text on paper is forbidden.
+**The Lit and Printed Rule.** A line colour has two values. The lit value lives on the navy sign and as fills (passed station dots, the rail fill, list and group markers, the primary button behind navy text). Text and labels on paper always use the printed ink. Lit colour text on paper is forbidden.
 
 **The One Line in Scope Rule.** A path view, a course sheet and a saved group speak only in the line in scope: rail, station dots, group headings, the saved bookmark, the active tab and the primary button all read from it. Lines meet only where a sign lists departures: the board, the brand mark, and the "Next line" sign at the foot of a path.
 
@@ -359,7 +359,7 @@ The board panel: a lit sign that does not change with the theme.
 - **Display** (Manrope 800, fluid from 32px to the 54px ceiling, 1.02, −0.035em): the hero headline, its first sentence dimmed to Ink 3 at weight 700. Page titles (Saved, the load error) use the same voice capped at 48px, line height 1.05.
 - **Headline** (Manrope 750, 24px, 1.15, −0.02em): section headings, the timetable heading, the sheet title.
 - **Title** (Manrope 750, 19px, 1.15, −0.015em): station names and the sheet's "Start here" course; 18px for sub-headings and saved-group names.
-- **Item** (Manrope 700, 16px, 1.3, −0.01em): course titles, row headings, step names, track names.
+- **Item** (Manrope 700, 16px, 1.3, −0.01em): course titles; row headings, step names and track names take the same size at 750.
 - **Body** (Manrope 450, 16px, 1.55): running text; leads and intros at 16.5px. Measures are capped between 44ch and 62ch.
 - **Body Small** (Manrope 450, 15px, 1.55): secondary lines in rows, notes, callouts, quotes.
 - **Caption** (Manrope 650, 13px, 1.4): providers above course titles, station "when" lines, citations; the board's "calling at" line at 13.5px.
@@ -367,7 +367,7 @@ The board panel: a lit sign that does not change with the theme.
 - **Chip** (Manrope 700, 12.5px, +0.005em): fare and meta chips. Tab labels are 11.5px at 700 (13.5px on desktop).
 
 ### Named Rules
-**The Sign Face Rule.** Doto appears only on the navy panel, always uppercase, always weight 800, always tracked open (+0.02em to +0.08em). It never sets body copy, paper headings or controls.
+**The Sign Face Rule.** Doto appears only on the navy panel, always uppercase, always weight 800, always tracked open (+0.02em to +0.08em). It never sets body copy, paper headings, buttons or the tab bar.
 
 **The Tabular Clock Rule.** Every number that times or counts (board times, the clock, station times, course counts, week numbers, the saved badge, plan progress) uses tabular figures.
 
@@ -385,7 +385,7 @@ Touch targets are 44px minimum; the save toggle and week toggle are 48px; button
 
 ## Elevation & Depth
 
-A hybrid. Paper is flat: cards and service rows sit on Card White with a 1px Rule border and no shadow, and depth on paper comes from the tonal step between Leaflet Paper, Card White and Pressed Paper. Lift is reserved for three things: the lit sign, the course sheet, and the toast. At night shadows cannot be seen against the dark ground, so the sign trades its drop shadow for a 1px hairline ring.
+A hybrid. Paper is flat: cards and service rows sit on Card White with a 1px Rule border and no shadow, and depth on paper comes from the tonal step between Leaflet Paper, Card White and Pressed Paper. Lift is reserved for three things, the lit sign, the course sheet and the toast, plus a hover glow on the primary button. At night shadows cannot be seen against the dark ground, so the sign trades its drop shadow for a 1px hairline ring.
 
 ### Shadow Vocabulary
 - **Sign lift, day** (`box-shadow: 0 18px 40px -22px rgba(11, 20, 51, 0.55), 0 2px 6px -2px rgba(11, 20, 51, 0.18)`): the board panel, platform sign and "Next line" sign on paper.
@@ -400,14 +400,14 @@ A hybrid. Paper is flat: cards and service rows sit on Card White with a 1px Rul
 
 ## Shapes
 
-Corners step up with the size of the surface: 10px for station rows, 14px for paper cards, service rows, the tab pill and the toast's button row, 20px for the lit signs, 24px for the sheet's top corners (all four from 700px). Chips, buttons, the skip link and the saved badge are full pills. Icon buttons are circles.
+Corners step up with the size of the surface: 10px for station rows, 14px for paper cards, service rows and the tab pill, 16px for the toast, 20px for the lit signs, 24px for the sheet's top corners (all four from 700px). Chips, buttons, the skip link and the saved badge are full pills. Icon buttons are circles.
 
 The circle is the world's shape. Stations are 17px rings with a 3px border that fill with the line colour once passed; the rail is a 3px rounded bar; list bullets, saved-group markers, the top bar's line marker and the board's course counts lead with small line-coloured dots (7–10px); the sheet's "what you learn" list is a short route of 9px ringed stops joined by a 2px line; the brand mark is three dots on one rule. The sign's texture is a 5px grid of 1px dots, the LED matrix itself.
 
 Borders are 1px hairlines, rising to 1.5px for controls drawn as outlines (checkbox, week ring, numbered steps). The one dashed border is the empty Saved state, a slot waiting for a course.
 
 ### Named Rules
-**The Fill Means Free Rule.** Every fare label leads with an 8px circle whose fill says how much is free: full for "Free", half for "Free · paid exam", "Free · no credential" and "Partly free", empty for "Paid · aid available" and "Paid". Paid labels also drop their fill and show an outline.
+**The Fill Means Free Rule.** Every fare label leads with an 8px circle whose fill says how much is free: full for "Free", half for "Free · paid exam", "Free · no credential" and "Partly free", empty for "Paid · aid available" and "Paid". The plain "Paid" label also drops its chip fill for an outline.
 
 ## Components
 
@@ -432,7 +432,7 @@ Full pills, heavy type, pressed to 97% under the finger.
 - **Internal Padding:** 16px (18px for statistic and quote blocks, 14px for tracks and callouts).
 
 ### Service Row
-A course, as one line on the timetable. A card split into a main button and a 48px save column. The main button stacks the provider (caption, Ink 3), the course title (item), then its fare chip and meta chips. The save column holds an outlined bookmark in Ink 3; saved, it fills with the line in scope and pops (0.7 → 1.18 → 1 over 420ms) with an 8ms haptic tick and an undo toast. On Saved, a removed row slides 16px right as it fades before the list re-renders.
+A course, as one line on the timetable. A card split into a main button and a 48px save column. The main button stacks the provider (caption, Ink 3), the course title (item), then its fare chip and meta chips. The save column holds an outlined bookmark in Ink 3; saved, it fills with the line in scope's printed ink (so it keeps 3:1 on paper) and pops (0.7 → 1.18 → 1 over 420ms) with an 8ms haptic tick and an undo toast. On Saved, a removed row slides 16px right as it fades before the list re-renders.
 
 ### Inputs / Fields
 - **Style:** the only input is the self-check: a 52px paper card holding a 24px checkbox drawn as a 7px-rounded square with a 1.5px Strong Rule border.
@@ -460,7 +460,7 @@ A modal bottom sheet on the page ground with a 40px grip, a close button, and a 
 Myths and stations open the same way: the panel grows from zero height over 320ms ease-out while its content fades and drops in 4px, and the chevron turns 180°. Opening a myth strikes the myth through in Timetable Red, as a corrected timetable is, and reveals the reality beside a green tick.
 
 ### Toast
-A 16px-cornered ink slab with paper text, one at a time up to two, rising 16px into place above the tab bar and dwelling 3.6 seconds (paused while the pointer rests on it), with an Undo button on a 14% paper tint.
+A 16px-cornered ink slab with paper text, at most two stacked, rising 16px into place above the tab bar and dwelling 3.6 seconds (paused while the pointer rests on it), with an Undo button on a 14% paper tint.
 
 ## Do's and Don'ts
 
@@ -481,7 +481,7 @@ A 16px-cornered ink slab with paper text, one at a time up to two, rising 16px i
 - **Don't** mix line colours inside a path view, sheet or saved group; only departure signs list several lines.
 - **Don't** use green for anything but "free" and confirmations, and never as a line colour.
 - **Don't** invert the board panel for day mode; the sign stays lit and navy.
-- **Don't** set Doto on paper, in body copy, in buttons or in navigation.
+- **Don't** set Doto on paper, in body copy, in buttons or in the tab bar.
 - **Don't** give a paper card a shadow, or stack a border under a wide soft shadow.
 - **Don't** put a small label or kicker above a heading; the heading carries its own weight.
 - **Don't** loop motion on content; the loading shimmer is the only loop and it ends when the data arrives.

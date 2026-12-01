@@ -1,0 +1,1129 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T23:17:04Z",
+  "title": "Design System: Build a path",
+  "extensions": {
+    "colorMeta": {
+      "cyber": {
+        "role": "primary",
+        "displayName": "Signal Coral",
+        "canonical": "#ff7a85",
+        "tonalRamp": [
+          "oklch(15% 0.107 17)",
+          "oklch(26% 0.162 17)",
+          "oklch(38% 0.162 17)",
+          "oklch(49% 0.162 17)",
+          "oklch(61% 0.162 17)",
+          "oklch(72% 0.162 17)",
+          "oklch(84% 0.115 17)",
+          "oklch(95% 0.040 17)"
+        ],
+        "theme": "both",
+        "cssVar": "--cyber"
+      },
+      "ai": {
+        "role": "primary",
+        "displayName": "Signal Amber",
+        "canonical": "#ffc857",
+        "tonalRamp": [
+          "oklch(15% 0.142 83)",
+          "oklch(26% 0.142 83)",
+          "oklch(38% 0.142 83)",
+          "oklch(49% 0.142 83)",
+          "oklch(61% 0.142 83)",
+          "oklch(72% 0.142 83)",
+          "oklch(84% 0.142 83)",
+          "oklch(95% 0.057 83)"
+        ],
+        "theme": "both",
+        "cssVar": "--ai"
+      },
+      "soft": {
+        "role": "primary",
+        "displayName": "Signal Aqua",
+        "canonical": "#5ce1e6",
+        "tonalRamp": [
+          "oklch(15% 0.109 199)",
+          "oklch(26% 0.115 199)",
+          "oklch(38% 0.115 199)",
+          "oklch(49% 0.115 199)",
+          "oklch(61% 0.115 199)",
+          "oklch(72% 0.115 199)",
+          "oklch(84% 0.115 199)",
+          "oklch(95% 0.041 199)"
+        ],
+        "theme": "both",
+        "cssVar": "--soft"
+      },
+      "cyber-ink": {
+        "role": "primary",
+        "displayName": "Timetable Red",
+        "canonical": "#c22f45",
+        "tonalRamp": [
+          "oklch(15% 0.094 18)",
+          "oklch(26% 0.143 18)",
+          "oklch(38% 0.173 18)",
+          "oklch(49% 0.182 18)",
+          "oklch(61% 0.175 18)",
+          "oklch(72% 0.148 18)",
+          "oklch(84% 0.101 18)",
+          "oklch(95% 0.035 18)"
+        ],
+        "theme": "light",
+        "cssVar": "--cyber-ink"
+      },
+      "ai-ink": {
+        "role": "primary",
+        "displayName": "Timetable Ochre",
+        "canonical": "#875800",
+        "tonalRamp": [
+          "oklch(15% 0.054 73)",
+          "oklch(26% 0.083 73)",
+          "oklch(38% 0.100 73)",
+          "oklch(49% 0.106 73)",
+          "oklch(61% 0.101 73)",
+          "oklch(72% 0.085 73)",
+          "oklch(84% 0.058 73)",
+          "oklch(95% 0.020 73)"
+        ],
+        "theme": "light",
+        "cssVar": "--ai-ink"
+      },
+      "soft-ink": {
+        "role": "primary",
+        "displayName": "Timetable Teal",
+        "canonical": "#00727a",
+        "tonalRamp": [
+          "oklch(15% 0.044 203)",
+          "oklch(26% 0.067 203)",
+          "oklch(38% 0.081 203)",
+          "oklch(49% 0.086 203)",
+          "oklch(61% 0.082 203)",
+          "oklch(72% 0.069 203)",
+          "oklch(84% 0.047 203)",
+          "oklch(95% 0.016 203)"
+        ],
+        "theme": "light",
+        "cssVar": "--soft-ink"
+      },
+      "cyber-ink-dark": {
+        "role": "primary",
+        "displayName": "Timetable Red, Night",
+        "canonical": "#ff8f99",
+        "tonalRamp": [
+          "oklch(15% 0.098 15)",
+          "oklch(26% 0.135 15)",
+          "oklch(38% 0.135 15)",
+          "oklch(49% 0.135 15)",
+          "oklch(61% 0.135 15)",
+          "oklch(72% 0.135 15)",
+          "oklch(84% 0.106 15)",
+          "oklch(95% 0.037 15)"
+        ],
+        "theme": "dark",
+        "cssVar": "--cyber-ink"
+      },
+      "ai-ink-dark": {
+        "role": "primary",
+        "displayName": "Timetable Ochre, Night",
+        "canonical": "#ffd27a",
+        "tonalRamp": [
+          "oklch(15% 0.118 83)",
+          "oklch(26% 0.118 83)",
+          "oklch(38% 0.118 83)",
+          "oklch(49% 0.118 83)",
+          "oklch(61% 0.118 83)",
+          "oklch(72% 0.118 83)",
+          "oklch(84% 0.118 83)",
+          "oklch(95% 0.055 83)"
+        ],
+        "theme": "dark",
+        "cssVar": "--ai-ink"
+      },
+      "soft-ink-dark": {
+        "role": "primary",
+        "displayName": "Timetable Teal, Night",
+        "canonical": "#74e6ea",
+        "tonalRamp": [
+          "oklch(15% 0.104 198)",
+          "oklch(26% 0.104 198)",
+          "oklch(38% 0.104 198)",
+          "oklch(49% 0.104 198)",
+          "oklch(61% 0.104 198)",
+          "oklch(72% 0.104 198)",
+          "oklch(84% 0.104 198)",
+          "oklch(95% 0.041 198)"
+        ],
+        "theme": "dark",
+        "cssVar": "--soft-ink"
+      },
+      "on-lit": {
+        "role": "secondary",
+        "displayName": "Navy on Lit",
+        "canonical": "#0b1433",
+        "tonalRamp": [
+          "oklch(15% 0.049 268)",
+          "oklch(26% 0.063 268)",
+          "oklch(38% 0.063 268)",
+          "oklch(49% 0.063 268)",
+          "oklch(61% 0.063 268)",
+          "oklch(72% 0.063 268)",
+          "oklch(84% 0.053 268)",
+          "oklch(95% 0.018 268)"
+        ],
+        "theme": "both",
+        "cssVar": null
+      },
+      "panel": {
+        "role": "secondary",
+        "displayName": "Board Navy",
+        "canonical": "#0a1230",
+        "tonalRamp": [
+          "oklch(15% 0.049 269)",
+          "oklch(26% 0.061 269)",
+          "oklch(38% 0.061 269)",
+          "oklch(49% 0.061 269)",
+          "oklch(61% 0.061 269)",
+          "oklch(72% 0.061 269)",
+          "oklch(84% 0.053 269)",
+          "oklch(95% 0.018 269)"
+        ],
+        "theme": "light",
+        "cssVar": "--panel"
+      },
+      "panel-2": {
+        "role": "secondary",
+        "displayName": "Board Navy, Pressed",
+        "canonical": "#111b42",
+        "tonalRamp": [
+          "oklch(15% 0.053 269)",
+          "oklch(26% 0.075 269)",
+          "oklch(38% 0.075 269)",
+          "oklch(49% 0.075 269)",
+          "oklch(61% 0.075 269)",
+          "oklch(72% 0.075 269)",
+          "oklch(84% 0.057 269)",
+          "oklch(95% 0.020 269)"
+        ],
+        "theme": "light",
+        "cssVar": "--panel-2"
+      },
+      "panel-dark": {
+        "role": "secondary",
+        "displayName": "Board Navy, Night",
+        "canonical": "#0b1536",
+        "tonalRamp": [
+          "oklch(15% 0.051 268)",
+          "oklch(26% 0.066 268)",
+          "oklch(38% 0.066 268)",
+          "oklch(49% 0.066 268)",
+          "oklch(61% 0.066 268)",
+          "oklch(72% 0.066 268)",
+          "oklch(84% 0.055 268)",
+          "oklch(95% 0.019 268)"
+        ],
+        "theme": "dark",
+        "cssVar": "--panel"
+      },
+      "panel-2-dark": {
+        "role": "secondary",
+        "displayName": "Board Navy, Pressed, Night",
+        "canonical": "#121e48",
+        "tonalRamp": [
+          "oklch(15% 0.054 268)",
+          "oklch(26% 0.080 268)",
+          "oklch(38% 0.080 268)",
+          "oklch(49% 0.080 268)",
+          "oklch(61% 0.080 268)",
+          "oklch(72% 0.080 268)",
+          "oklch(84% 0.058 268)",
+          "oklch(95% 0.020 268)"
+        ],
+        "theme": "dark",
+        "cssVar": "--panel-2"
+      },
+      "panel-ink": {
+        "role": "secondary",
+        "displayName": "Sign White",
+        "canonical": "#f4f7ff",
+        "tonalRamp": [
+          "oklch(15% 0.011 270)",
+          "oklch(26% 0.011 270)",
+          "oklch(38% 0.011 270)",
+          "oklch(49% 0.011 270)",
+          "oklch(61% 0.011 270)",
+          "oklch(72% 0.011 270)",
+          "oklch(84% 0.011 270)",
+          "oklch(95% 0.006 270)"
+        ],
+        "theme": "both",
+        "cssVar": "--panel-ink"
+      },
+      "panel-ink-2": {
+        "role": "secondary",
+        "displayName": "Sign Grey",
+        "canonical": "#aeb9dc",
+        "tonalRamp": [
+          "oklch(15% 0.039 271)",
+          "oklch(26% 0.051 271)",
+          "oklch(38% 0.051 271)",
+          "oklch(49% 0.051 271)",
+          "oklch(61% 0.051 271)",
+          "oklch(72% 0.051 271)",
+          "oklch(84% 0.042 271)",
+          "oklch(95% 0.015 271)"
+        ],
+        "theme": "both",
+        "cssVar": "--panel-ink-2"
+      },
+      "panel-rule": {
+        "role": "secondary",
+        "displayName": "Sign Rule",
+        "canonical": "rgba(174, 185, 220, 0.14)",
+        "tonalRamp": [
+          "oklch(15% 0.039 271)",
+          "oklch(26% 0.051 271)",
+          "oklch(38% 0.051 271)",
+          "oklch(49% 0.051 271)",
+          "oklch(61% 0.051 271)",
+          "oklch(72% 0.051 271)",
+          "oklch(84% 0.042 271)",
+          "oklch(95% 0.015 271)"
+        ],
+        "theme": "both",
+        "cssVar": "--panel-rule"
+      },
+      "panel-dot": {
+        "role": "secondary",
+        "displayName": "Board Dot",
+        "canonical": "rgba(174, 185, 220, 0.07)",
+        "tonalRamp": [
+          "oklch(15% 0.039 271)",
+          "oklch(26% 0.051 271)",
+          "oklch(38% 0.051 271)",
+          "oklch(49% 0.051 271)",
+          "oklch(61% 0.051 271)",
+          "oklch(72% 0.051 271)",
+          "oklch(84% 0.042 271)",
+          "oklch(95% 0.015 271)"
+        ],
+        "theme": "both",
+        "cssVar": "--panel-dot"
+      },
+      "free-bg": {
+        "role": "tertiary",
+        "displayName": "Fare Green Wash",
+        "canonical": "#dff3e7",
+        "tonalRamp": [
+          "oklch(15% 0.026 160)",
+          "oklch(26% 0.026 160)",
+          "oklch(38% 0.026 160)",
+          "oklch(49% 0.026 160)",
+          "oklch(61% 0.026 160)",
+          "oklch(72% 0.026 160)",
+          "oklch(84% 0.026 160)",
+          "oklch(95% 0.014 160)"
+        ],
+        "theme": "light",
+        "cssVar": "--free-bg"
+      },
+      "free-ink": {
+        "role": "tertiary",
+        "displayName": "Fare Green",
+        "canonical": "#0c6535",
+        "tonalRamp": [
+          "oklch(15% 0.057 153)",
+          "oklch(26% 0.087 153)",
+          "oklch(38% 0.105 153)",
+          "oklch(49% 0.110 153)",
+          "oklch(61% 0.106 153)",
+          "oklch(72% 0.090 153)",
+          "oklch(84% 0.061 153)",
+          "oklch(95% 0.021 153)"
+        ],
+        "theme": "light",
+        "cssVar": "--free-ink"
+      },
+      "free-bg-dark": {
+        "role": "tertiary",
+        "displayName": "Fare Green Wash, Night",
+        "canonical": "rgba(84, 214, 140, 0.15)",
+        "tonalRamp": [
+          "oklch(15% 0.118 155)",
+          "oklch(26% 0.157 155)",
+          "oklch(38% 0.157 155)",
+          "oklch(49% 0.157 155)",
+          "oklch(61% 0.157 155)",
+          "oklch(72% 0.157 155)",
+          "oklch(84% 0.128 155)",
+          "oklch(95% 0.044 155)"
+        ],
+        "theme": "dark",
+        "cssVar": "--free-bg"
+      },
+      "free-ink-dark": {
+        "role": "tertiary",
+        "displayName": "Fare Green, Night",
+        "canonical": "#86e8ae",
+        "tonalRamp": [
+          "oklch(15% 0.124 157)",
+          "oklch(26% 0.124 157)",
+          "oklch(38% 0.124 157)",
+          "oklch(49% 0.124 157)",
+          "oklch(61% 0.124 157)",
+          "oklch(72% 0.124 157)",
+          "oklch(84% 0.124 157)",
+          "oklch(95% 0.048 157)"
+        ],
+        "theme": "dark",
+        "cssVar": "--free-ink"
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Leaflet Paper",
+        "canonical": "#f4f6fa",
+        "tonalRamp": [
+          "oklch(15% 0.006 265)",
+          "oklch(26% 0.006 265)",
+          "oklch(38% 0.006 265)",
+          "oklch(49% 0.006 265)",
+          "oklch(61% 0.006 265)",
+          "oklch(72% 0.006 265)",
+          "oklch(84% 0.006 265)",
+          "oklch(95% 0.003 265)"
+        ],
+        "theme": "light",
+        "cssVar": "--bg"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Card White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 90)",
+          "oklch(26% 0.000 90)",
+          "oklch(38% 0.000 90)",
+          "oklch(49% 0.000 90)",
+          "oklch(61% 0.000 90)",
+          "oklch(72% 0.000 90)",
+          "oklch(84% 0.000 90)",
+          "oklch(95% 0.000 90)"
+        ],
+        "theme": "light",
+        "cssVar": "--surface"
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Pressed Paper",
+        "canonical": "#e9edf5",
+        "tonalRamp": [
+          "oklch(15% 0.012 265)",
+          "oklch(26% 0.012 265)",
+          "oklch(38% 0.012 265)",
+          "oklch(49% 0.012 265)",
+          "oklch(61% 0.012 265)",
+          "oklch(72% 0.012 265)",
+          "oklch(84% 0.012 265)",
+          "oklch(95% 0.006 265)"
+        ],
+        "theme": "light",
+        "cssVar": "--surface-2"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Timetable Ink",
+        "canonical": "#0c1533",
+        "tonalRamp": [
+          "oklch(15% 0.047 268)",
+          "oklch(26% 0.061 268)",
+          "oklch(38% 0.061 268)",
+          "oklch(49% 0.061 268)",
+          "oklch(61% 0.061 268)",
+          "oklch(72% 0.061 268)",
+          "oklch(84% 0.051 268)",
+          "oklch(95% 0.018 268)"
+        ],
+        "theme": "light",
+        "cssVar": "--ink"
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#48516f",
+        "tonalRamp": [
+          "oklch(15% 0.026 271)",
+          "oklch(26% 0.040 271)",
+          "oklch(38% 0.049 271)",
+          "oklch(49% 0.051 271)",
+          "oklch(61% 0.049 271)",
+          "oklch(72% 0.042 271)",
+          "oklch(84% 0.028 271)",
+          "oklch(95% 0.010 271)"
+        ],
+        "theme": "light",
+        "cssVar": "--ink-2"
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink 3",
+        "canonical": "#5c6583",
+        "tonalRamp": [
+          "oklch(15% 0.025 272)",
+          "oklch(26% 0.038 272)",
+          "oklch(38% 0.046 272)",
+          "oklch(49% 0.049 272)",
+          "oklch(61% 0.047 272)",
+          "oklch(72% 0.039 272)",
+          "oklch(84% 0.027 272)",
+          "oklch(95% 0.009 272)"
+        ],
+        "theme": "light",
+        "cssVar": "--ink-3"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "rgba(12, 21, 51, 0.12)",
+        "tonalRamp": [
+          "oklch(15% 0.047 268)",
+          "oklch(26% 0.061 268)",
+          "oklch(38% 0.061 268)",
+          "oklch(49% 0.061 268)",
+          "oklch(61% 0.061 268)",
+          "oklch(72% 0.061 268)",
+          "oklch(84% 0.051 268)",
+          "oklch(95% 0.018 268)"
+        ],
+        "theme": "light",
+        "cssVar": "--rule"
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Rule",
+        "canonical": "rgba(12, 21, 51, 0.22)",
+        "tonalRamp": [
+          "oklch(15% 0.047 268)",
+          "oklch(26% 0.061 268)",
+          "oklch(38% 0.061 268)",
+          "oklch(49% 0.061 268)",
+          "oklch(61% 0.061 268)",
+          "oklch(72% 0.061 268)",
+          "oklch(84% 0.051 268)",
+          "oklch(95% 0.018 268)"
+        ],
+        "theme": "light",
+        "cssVar": "--rule-strong"
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Signal Blue",
+        "canonical": "#2c4bd6",
+        "tonalRamp": [
+          "oklch(15% 0.110 267)",
+          "oklch(26% 0.167 267)",
+          "oklch(38% 0.202 267)",
+          "oklch(49% 0.215 267)",
+          "oklch(61% 0.205 267)",
+          "oklch(72% 0.173 267)",
+          "oklch(84% 0.118 267)",
+          "oklch(95% 0.041 267)"
+        ],
+        "theme": "light",
+        "cssVar": "--focus"
+      },
+      "selection": {
+        "role": "neutral",
+        "displayName": "Selection",
+        "canonical": "rgba(44, 75, 214, 0.18)",
+        "tonalRamp": [
+          "oklch(15% 0.110 267)",
+          "oklch(26% 0.167 267)",
+          "oklch(38% 0.202 267)",
+          "oklch(49% 0.215 267)",
+          "oklch(61% 0.205 267)",
+          "oklch(72% 0.173 267)",
+          "oklch(84% 0.118 267)",
+          "oklch(95% 0.041 267)"
+        ],
+        "theme": "light",
+        "cssVar": "--selection"
+      },
+      "scrim": {
+        "role": "neutral",
+        "displayName": "Scrim",
+        "canonical": "rgba(6, 11, 31, 0.42)",
+        "tonalRamp": [
+          "oklch(15% 0.041 269)",
+          "oklch(26% 0.043 269)",
+          "oklch(38% 0.043 269)",
+          "oklch(49% 0.043 269)",
+          "oklch(61% 0.043 269)",
+          "oklch(72% 0.043 269)",
+          "oklch(84% 0.043 269)",
+          "oklch(95% 0.015 269)"
+        ],
+        "theme": "light",
+        "cssVar": "--scrim"
+      },
+      "bg-dark": {
+        "role": "neutral",
+        "displayName": "Night Ground",
+        "canonical": "#060b1f",
+        "tonalRamp": [
+          "oklch(15% 0.041 269)",
+          "oklch(26% 0.043 269)",
+          "oklch(38% 0.043 269)",
+          "oklch(49% 0.043 269)",
+          "oklch(61% 0.043 269)",
+          "oklch(72% 0.043 269)",
+          "oklch(84% 0.043 269)",
+          "oklch(95% 0.015 269)"
+        ],
+        "theme": "dark",
+        "cssVar": "--bg"
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Night Card",
+        "canonical": "#0c1431",
+        "tonalRamp": [
+          "oklch(15% 0.046 269)",
+          "oklch(26% 0.059 269)",
+          "oklch(38% 0.059 269)",
+          "oklch(49% 0.059 269)",
+          "oklch(61% 0.059 269)",
+          "oklch(72% 0.059 269)",
+          "oklch(84% 0.050 269)",
+          "oklch(95% 0.017 269)"
+        ],
+        "theme": "dark",
+        "cssVar": "--surface"
+      },
+      "surface-2-dark": {
+        "role": "neutral",
+        "displayName": "Night Pressed",
+        "canonical": "#131d43",
+        "tonalRamp": [
+          "oklch(15% 0.050 269)",
+          "oklch(26% 0.073 269)",
+          "oklch(38% 0.073 269)",
+          "oklch(49% 0.073 269)",
+          "oklch(61% 0.073 269)",
+          "oklch(72% 0.073 269)",
+          "oklch(84% 0.054 269)",
+          "oklch(95% 0.019 269)"
+        ],
+        "theme": "dark",
+        "cssVar": "--surface-2"
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#f4f7ff",
+        "tonalRamp": [
+          "oklch(15% 0.011 270)",
+          "oklch(26% 0.011 270)",
+          "oklch(38% 0.011 270)",
+          "oklch(49% 0.011 270)",
+          "oklch(61% 0.011 270)",
+          "oklch(72% 0.011 270)",
+          "oklch(84% 0.011 270)",
+          "oklch(95% 0.006 270)"
+        ],
+        "theme": "dark",
+        "cssVar": "--ink"
+      },
+      "ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Ink 2, Night",
+        "canonical": "#b4bfe0",
+        "tonalRamp": [
+          "oklch(15% 0.039 271)",
+          "oklch(26% 0.048 271)",
+          "oklch(38% 0.048 271)",
+          "oklch(49% 0.048 271)",
+          "oklch(61% 0.048 271)",
+          "oklch(72% 0.048 271)",
+          "oklch(84% 0.043 271)",
+          "oklch(95% 0.015 271)"
+        ],
+        "theme": "dark",
+        "cssVar": "--ink-2"
+      },
+      "ink-3-dark": {
+        "role": "neutral",
+        "displayName": "Ink 3, Night",
+        "canonical": "#95a2cc",
+        "tonalRamp": [
+          "oklch(15% 0.040 271)",
+          "oklch(26% 0.060 271)",
+          "oklch(38% 0.063 271)",
+          "oklch(49% 0.063 271)",
+          "oklch(61% 0.063 271)",
+          "oklch(72% 0.063 271)",
+          "oklch(84% 0.043 271)",
+          "oklch(95% 0.015 271)"
+        ],
+        "theme": "dark",
+        "cssVar": "--ink-3"
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Rule, Night",
+        "canonical": "rgba(174, 185, 220, 0.13)",
+        "tonalRamp": [
+          "oklch(15% 0.039 271)",
+          "oklch(26% 0.051 271)",
+          "oklch(38% 0.051 271)",
+          "oklch(49% 0.051 271)",
+          "oklch(61% 0.051 271)",
+          "oklch(72% 0.051 271)",
+          "oklch(84% 0.042 271)",
+          "oklch(95% 0.015 271)"
+        ],
+        "theme": "dark",
+        "cssVar": "--rule"
+      },
+      "rule-strong-dark": {
+        "role": "neutral",
+        "displayName": "Strong Rule, Night",
+        "canonical": "rgba(174, 185, 220, 0.24)",
+        "tonalRamp": [
+          "oklch(15% 0.039 271)",
+          "oklch(26% 0.051 271)",
+          "oklch(38% 0.051 271)",
+          "oklch(49% 0.051 271)",
+          "oklch(61% 0.051 271)",
+          "oklch(72% 0.051 271)",
+          "oklch(84% 0.042 271)",
+          "oklch(95% 0.015 271)"
+        ],
+        "theme": "dark",
+        "cssVar": "--rule-strong"
+      },
+      "focus-dark": {
+        "role": "neutral",
+        "displayName": "Signal Blue, Night",
+        "canonical": "#9db0ff",
+        "tonalRamp": [
+          "oklch(15% 0.084 273)",
+          "oklch(26% 0.115 273)",
+          "oklch(38% 0.115 273)",
+          "oklch(49% 0.115 273)",
+          "oklch(61% 0.115 273)",
+          "oklch(72% 0.115 273)",
+          "oklch(84% 0.090 273)",
+          "oklch(95% 0.031 273)"
+        ],
+        "theme": "dark",
+        "cssVar": "--focus"
+      },
+      "selection-dark": {
+        "role": "neutral",
+        "displayName": "Selection, Night",
+        "canonical": "rgba(157, 176, 255, 0.28)",
+        "tonalRamp": [
+          "oklch(15% 0.084 273)",
+          "oklch(26% 0.115 273)",
+          "oklch(38% 0.115 273)",
+          "oklch(49% 0.115 273)",
+          "oklch(61% 0.115 273)",
+          "oklch(72% 0.115 273)",
+          "oklch(84% 0.090 273)",
+          "oklch(95% 0.031 273)"
+        ],
+        "theme": "dark",
+        "cssVar": "--selection"
+      },
+      "scrim-dark": {
+        "role": "neutral",
+        "displayName": "Scrim, Night",
+        "canonical": "rgba(2, 5, 16, 0.62)",
+        "tonalRamp": [
+          "oklch(15% 0.029 263)",
+          "oklch(26% 0.029 263)",
+          "oklch(38% 0.029 263)",
+          "oklch(49% 0.029 263)",
+          "oklch(61% 0.029 263)",
+          "oklch(72% 0.029 263)",
+          "oklch(84% 0.029 263)",
+          "oklch(95% 0.013 263)"
+        ],
+        "theme": "dark",
+        "cssVar": "--scrim"
+      }
+    },
+    "typographyMeta": {
+      "board-sign": {
+        "displayName": "Board Sign",
+        "purpose": "Line name on a path's platform sign. Uppercase. Fluid: clamp(22px, calc((100vw - 2 * var(--gutter) - 44px) / 9), 52px); the token is the ceiling."
+      },
+      "board-destination": {
+        "displayName": "Board Destination",
+        "purpose": "Destinations on the departures board in the lit line colour. Uppercase. Fluid: clamp(16px, calc((100vw - 2 * var(--gutter) - 132px) / 8.8), 30px); 24px on the Next line sign."
+      },
+      "board-head": {
+        "displayName": "Board Head",
+        "purpose": "The Departures title (+0.08em) and the live clock (+0.06em, tabular, Signal Amber). Uppercase."
+      },
+      "board-time": {
+        "displayName": "Board Time",
+        "purpose": "The board's time column (18 MO, NOW). Uppercase, tabular."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only, first sentence dimmed to Ink 3 at 700. Fluid: clamp(32px, 9.4vw, 54px). Page titles use clamp(32px, 9vw, 48px) at line height 1.05."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings, the Stations heading, the sheet title (-0.025em)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Station names and the sheet's Start here course; 18px for sub-headings and saved-group names."
+      },
+      "item": {
+        "displayName": "Item",
+        "purpose": "Course titles, row headings, step names, track names (750)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; leads at 16.5px. Measures capped between 44ch and 62ch."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Secondary lines in rows, notes, callouts, quotes, toasts."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Providers above course titles, station when lines, citations; the board's calling-at line at 13.5px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase group headings inside a station and section headings inside the sheet, in the line's printed ink. Board column heads at 11px, +0.1em."
+      },
+      "chip": {
+        "displayName": "Chip",
+        "purpose": "Fare and meta chips."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Primary and quiet buttons."
+      },
+      "tab": {
+        "displayName": "Tab",
+        "purpose": "Tab bar labels; 13.5px beside the icon from 900px."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sign-lift",
+        "value": "0 18px 40px -22px rgba(11, 20, 51, 0.55), 0 2px 6px -2px rgba(11, 20, 51, 0.18)",
+        "purpose": "Board panel, platform sign and Next line sign on day paper (--shadow-panel)."
+      },
+      {
+        "name": "sign-hairline-night",
+        "value": "0 0 0 1px rgba(174, 185, 220, 0.12)",
+        "purpose": "The same signs at night: a 1px ring instead of a drop shadow (--shadow-panel, dark)."
+      },
+      {
+        "name": "sheet",
+        "value": "0 -12px 40px -18px rgba(11, 20, 51, 0.4)",
+        "purpose": "Course sheet, cast upward (--shadow-sheet)."
+      },
+      {
+        "name": "sheet-night",
+        "value": "0 -1px 0 rgba(174, 185, 220, 0.14), 0 -18px 40px -16px rgba(0, 0, 0, 0.6)",
+        "purpose": "Course sheet at night: top edge highlight plus a deeper upward shadow (--shadow-sheet, dark)."
+      },
+      {
+        "name": "toast",
+        "value": "0 12px 32px -12px rgba(6, 11, 31, 0.55)",
+        "purpose": "Undo toast above the tab bar."
+      },
+      {
+        "name": "line-glow",
+        "value": "0 8px 20px -10px var(--line)",
+        "purpose": "Primary button on pointer hover only, in the line in scope."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Default for entries, presses, disclosures, toasts and view swaps (--ease-out)."
+      },
+      {
+        "name": "ease-drawer",
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "purpose": "Shared-element view-transition groups, 440ms (--ease-drawer)."
+      },
+      {
+        "name": "spring",
+        "value": "linear(0, 0.0462, 0.1471, 0.2727, 0.4035, 0.5272, 0.6371, 0.7304, 0.8067, 0.8669, 0.9129, 0.947, 0.9714, 0.988, 0.9989, 1.0054, 1.0089, 1.0102, 1.0103, 1.0095, 1.0083, 1.007, 1.0056, 1.0044, 1.0033, 1.0024, 1.0017, 1.0012, 1.0007, 1.0004, 1.0002, 1)",
+        "purpose": "CSS spring for the tab pill (620ms, --spring-ms) and for icon, badge and week-ring scale (360ms) (--spring)."
+      },
+      {
+        "name": "sheet-open",
+        "value": "spring duration 0.5s, bounce 0",
+        "purpose": "Bottom sheet rises from off-screen; rAF-integrated so it can be caught and retargeted mid-flight."
+      },
+      {
+        "name": "sheet-close",
+        "value": "spring duration 0.34s, bounce 0, carries release velocity",
+        "purpose": "Sheet dismiss by button, scrim, Escape, Back, or drag past 35% height / fling over 0.5 px/ms."
+      },
+      {
+        "name": "sheet-snap-back",
+        "value": "spring duration 0.42s, bounce 0.18, carries release velocity",
+        "purpose": "Sheet returns to rest after a short drag; above rest the drag rubber-bands at 0.2x."
+      },
+      {
+        "name": "led-wipe",
+        "value": "steps(n, end) clip-path wipe, 36ms per character cell, delay 200ms + 100ms per row",
+        "purpose": "Board entrance: each destination is drawn first as unlit dots (line colour mixed 34% into the panel), then a lit copy wipes over it column by column. Once per session; skipped under reduced motion."
+      },
+      {
+        "name": "view-swap",
+        "value": "old 200ms ease-out to -20px x dir; new 340ms ease-out from 28px x dir",
+        "purpose": "Route change; direction follows tab order. Top bar and tab bar are held still."
+      },
+      {
+        "name": "shared-sign",
+        "value": "view-transition-name panel-<line> / dest-<line>, 440ms ease-drawer",
+        "purpose": "Board row grows into the platform sign and back; the destination name flies into the line name."
+      },
+      {
+        "name": "theme-crossfade",
+        "value": "240ms ease crossfade",
+        "purpose": "Theme switch; the toggle icon turns -90deg over 420ms."
+      },
+      {
+        "name": "entrance-rise",
+        "value": "460ms ease-out from 10px below, stagger 0 / 60 / 100 / 110ms",
+        "purpose": "First elements of each view only (headline, lead, board or sign, statistic). Content is visible by default."
+      },
+      {
+        "name": "timetable-marker",
+        "value": "rAF on scroll: fill scaleY and marker translateY to 50% of the viewport",
+        "purpose": "Line progress rides the rail; stations reached fill with the line colour (240ms). Hidden under reduced motion, all stations shown reached."
+      },
+      {
+        "name": "disclosure",
+        "value": "grid-template-rows 0fr to 1fr, 320ms ease-out; content opacity 260ms, 4px drop; chevron 180deg",
+        "purpose": "Stations and myths."
+      },
+      {
+        "name": "press",
+        "value": "140ms ease-out scale: 0.92 icon button, 0.97 button, 0.98 track, 0.985 cards and rows, 0.99 station row",
+        "purpose": "Touch feedback."
+      },
+      {
+        "name": "save-pop",
+        "value": "420ms ease-out, scale 0.7 to 1.18 to 1",
+        "purpose": "Bookmark on save and the Saved badge bump; with an 8ms haptic tick."
+      },
+      {
+        "name": "toast",
+        "value": "in 260ms opacity / 400ms ease-out from 16px and 0.98; out 180ms / 220ms to 8px; dwell 3600ms",
+        "purpose": "Undo toast; dwell pauses under the pointer."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "All animations and transitions rest at 0.01ms; skeleton shimmer stops; colour and opacity cues stay."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "board-where-hidden",
+        "value": "max-width: 339px",
+        "purpose": "Board head drops the place name."
+      },
+      {
+        "name": "gutter-375",
+        "value": "375px",
+        "purpose": "Gutter 16px to 20px."
+      },
+      {
+        "name": "tracks-2up",
+        "value": "400px",
+        "purpose": "Cyber tracks in two columns."
+      },
+      {
+        "name": "fares-2up",
+        "value": "420px",
+        "purpose": "Fare legend label and meaning side by side (172px label column)."
+      },
+      {
+        "name": "sheet-card",
+        "value": "700px",
+        "purpose": "Course sheet floats as a fully rounded card 16px above the bottom."
+      },
+      {
+        "name": "gutter-768",
+        "value": "768px",
+        "purpose": "Gutter 32px, top bar 64px."
+      },
+      {
+        "name": "desktop",
+        "value": "900px",
+        "purpose": "Tab bar moves into the top bar (68px); bottom bar removed; thin themed scrollbar with a fine pointer."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Departures Board",
+      "kind": "custom",
+      "refersTo": "board-panel",
+      "description": "The front door: a lit navy sign listing the three lines, each destination in Doto and its lit colour, with a live clock. Tapping a row opens that line's timetable.",
+      "html": "<section class=\"ds-board\"><div class=\"ds-board-head\"><span class=\"ds-board-title\">Departures</span><span class=\"ds-board-where\">ENSA Kénitra</span><span class=\"ds-board-clock\">23:04</span></div><div class=\"ds-board-cols\" aria-hidden=\"true\"><span>Time</span><span>Destination</span></div><a class=\"ds-board-row\" href=\"#\" style=\"--line: var(--cyber, #ff7a85)\"><span class=\"ds-br-time\">18 mo</span><span class=\"ds-br-main\"><span class=\"ds-br-dest\">Cybersecurity</span><span class=\"ds-br-via\">Calling at Foundations · Specialize · Expertise</span><span class=\"ds-br-count\">15 courses</span></span><svg class=\"ds-br-go\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"/></svg></a><a class=\"ds-board-row\" href=\"#\" style=\"--line: var(--ai, #ffc857)\"><span class=\"ds-br-time\">18 mo</span><span class=\"ds-br-main\"><span class=\"ds-br-dest\">AI / Data</span><span class=\"ds-br-via\">Calling at Foundations · Build · Specialize</span><span class=\"ds-br-count\">16 courses</span></span><svg class=\"ds-br-go\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"/></svg></a><a class=\"ds-board-row\" href=\"#\" style=\"--line: var(--soft, #5ce1e6)\"><span class=\"ds-br-time\">Now</span><span class=\"ds-br-main\"><span class=\"ds-br-dest\">Soft skills</span><span class=\"ds-br-via\">Calling at Learn the basics · Practice with people · Show it</span><span class=\"ds-br-count\">7 courses</span></span><svg class=\"ds-br-go\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"/></svg></a></section>",
+      "css": ".ds-board { overflow: hidden; max-width: 680px; font-family: var(--font, Manrope, ui-sans-serif, system-ui, sans-serif); color: var(--panel-ink, #f4f7ff); background-color: var(--panel, #0a1230); background-image: radial-gradient(var(--panel-dot, rgba(174,185,220,0.07)) 1px, transparent 1.4px); background-size: 5px 5px; border-radius: 20px; box-shadow: var(--shadow-panel, 0 18px 40px -22px rgba(11,20,51,0.55), 0 2px 6px -2px rgba(11,20,51,0.18)); color-scheme: dark; } .ds-board-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px 12px; border-bottom: 1px solid var(--panel-rule, rgba(174,185,220,0.14)); } .ds-board-title { font-family: var(--font-board, Doto, Manrope, ui-monospace, monospace); font-weight: 800; font-size: 18px; letter-spacing: 0.08em; text-transform: uppercase; } .ds-board-where { color: var(--panel-ink-2, #aeb9dc); font-size: 13px; font-weight: 600; white-space: nowrap; } .ds-board-clock { margin-left: auto; font-family: var(--font-board, Doto, Manrope, ui-monospace, monospace); font-weight: 800; font-size: 18px; letter-spacing: 0.06em; color: var(--ai, #ffc857); font-variant-numeric: tabular-nums; } .ds-board-cols { display: grid; grid-template-columns: 52px 1fr 20px; gap: 12px; padding: 10px 16px 0; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--panel-ink-2, #aeb9dc); } .ds-board-row { display: grid; grid-template-columns: 52px 1fr 20px; align-items: center; gap: 12px; padding: 14px 16px 16px; color: var(--panel-ink, #f4f7ff); text-decoration: none; background: var(--panel, #0a1230); transition: background-color 160ms ease; } .ds-board-row + .ds-board-row { border-top: 1px solid var(--panel-rule, rgba(174,185,220,0.14)); } .ds-board-row:hover, .ds-board-row:active { background-color: var(--panel-2, #111b42); } .ds-board-row:active .ds-br-main { transform: translateX(2px); } .ds-board-row:hover .ds-br-go { transform: translateX(3px); stroke: var(--line); } .ds-board-row:focus-visible { outline: 2px solid #9db0ff; outline-offset: -2px; border-radius: 6px; } .ds-br-time { align-self: start; padding-top: 4px; font-family: var(--font-board, Doto, Manrope, ui-monospace, monospace); font-weight: 800; font-size: 16px; letter-spacing: 0.04em; text-transform: uppercase; font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-br-main { min-width: 0; transition: transform 160ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-br-dest { display: block; font-family: var(--font-board, Doto, Manrope, ui-monospace, monospace); font-weight: 800; font-size: 30px; line-height: 1.05; letter-spacing: 0.02em; text-transform: uppercase; color: var(--line); overflow-wrap: anywhere; } .ds-br-via { display: block; margin-top: 6px; font-size: 13.5px; line-height: 1.4; color: var(--panel-ink-2, #aeb9dc); } .ds-br-count { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 12.5px; font-weight: 700; } .ds-br-count::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--line); } .ds-br-go { width: 20px; height: 20px; fill: none; stroke: var(--panel-ink-2, #aeb9dc); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 200ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); }"
+    },
+    {
+      "name": "Platform Sign",
+      "kind": "custom",
+      "refersTo": "platform-sign",
+      "description": "A line's header: the board panel carrying the line name in Doto at sign size, a dot-separated meta row and the tagline. The board row morphs into it.",
+      "html": "<header class=\"ds-sign\" style=\"--line: var(--soft, #5ce1e6)\"><h1 class=\"ds-sign-name\">Soft skills</h1><p class=\"ds-sign-meta\"><span>Starts today</span><span>3 stations</span><span>7 courses</span></p><p class=\"ds-sign-tag\">A course gives you the basics. Practice builds the skill.</p></header>",
+      "css": ".ds-sign { max-width: 680px; padding: 20px 18px 22px; font-family: var(--font, Manrope, ui-sans-serif, system-ui, sans-serif); color: var(--panel-ink, #f4f7ff); background-color: var(--panel, #0a1230); background-image: radial-gradient(var(--panel-dot, rgba(174,185,220,0.07)) 1px, transparent 1.4px); background-size: 5px 5px; border-radius: 20px; box-shadow: var(--shadow-panel, 0 18px 40px -22px rgba(11,20,51,0.55), 0 2px 6px -2px rgba(11,20,51,0.18)); } .ds-sign-name { margin: 0; font-family: var(--font-board, Doto, Manrope, ui-monospace, monospace); font-weight: 800; font-size: clamp(22px, 9vw, 52px); line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; color: var(--line); } .ds-sign-meta { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; font-size: 14px; font-weight: 650; } .ds-sign-meta span { display: inline-flex; align-items: center; gap: 8px; } .ds-sign-meta span + span::before { content: ''; width: 4px; height: 4px; border-radius: 50%; background: var(--panel-ink-2, #aeb9dc); margin-left: -8px; } .ds-sign-tag { margin: 10px 0 0; color: var(--panel-ink-2, #aeb9dc); font-size: 15px; max-width: 44ch; }"
+    },
+    {
+      "name": "Timetable Stations",
+      "kind": "custom",
+      "refersTo": "station-dot",
+      "description": "Stations of a line on a rail printed in the line colour; the fill and marker ride the rail as you scroll, and reached stations fill solid.",
+      "html": "<div class=\"ds-tt\" style=\"--line: var(--cyber, #ff7a85); --line-ink: var(--cyber-ink, #c22f45)\"><span class=\"ds-tt-rail\" aria-hidden=\"true\"></span><span class=\"ds-tt-fill\" aria-hidden=\"true\"></span><ol class=\"ds-tt-list\"><li class=\"ds-st ds-passed\"><span class=\"ds-st-time\">M0–6</span><span class=\"ds-st-dot\" aria-hidden=\"true\"></span><div class=\"ds-st-body\"><button class=\"ds-st-row\" type=\"button\" aria-expanded=\"true\"><span><span class=\"ds-st-name\">Foundations</span><span class=\"ds-st-when\">Months 0 to 6</span></span><svg class=\"ds-chev\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button><p class=\"ds-st-sum\">Understand how systems, networks and attacks work before you touch advanced tools.</p></div></li><li class=\"ds-st\"><span class=\"ds-st-time\">M6–18</span><span class=\"ds-st-dot\" aria-hidden=\"true\"></span><div class=\"ds-st-body\"><button class=\"ds-st-row\" type=\"button\" aria-expanded=\"false\"><span><span class=\"ds-st-name\">Specialize</span><span class=\"ds-st-when\">Months 6 to 18</span></span><svg class=\"ds-chev\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button><p class=\"ds-st-sum\">Pick one of six tracks and go deep for six to twelve months.</p></div></li></ol></div>",
+      "css": ".ds-tt { position: relative; max-width: 680px; font-family: var(--font, Manrope, ui-sans-serif, system-ui, sans-serif); color: var(--ink, #0c1533); --rail-x: 66px; } .ds-tt-list { margin: 0; padding: 0; list-style: none; } .ds-tt-rail, .ds-tt-fill { position: absolute; left: calc(var(--rail-x) + 7px); top: 12px; bottom: 12px; width: 3px; border-radius: 3px; } .ds-tt-rail { background: color-mix(in srgb, var(--line) 32%, var(--rule, rgba(12,21,51,0.12))); } .ds-tt-fill { background: var(--line); transform-origin: top; transform: scaleY(0.4); } .ds-st { position: relative; display: grid; grid-template-columns: var(--rail-x) 17px 1fr; padding-bottom: 28px; } .ds-st:last-child { padding-bottom: 4px; } .ds-st-time { padding: 7px 10px 0 0; font-weight: 800; font-size: 14px; letter-spacing: 0.01em; font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-st-dot { position: relative; z-index: 1; width: 17px; height: 17px; margin-top: 8px; border-radius: 50%; background: var(--bg, #f4f6fa); border: 3px solid var(--line-ink); transition: border-color 240ms ease, background-color 240ms ease; } .ds-st.ds-passed .ds-st-dot { border-color: var(--line); background: var(--line); } .ds-st-body { min-width: 0; padding-left: 14px; } .ds-st-row { display: grid; grid-template-columns: 1fr 24px; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; border-radius: 10px; cursor: pointer; transition: transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-st-row:active { transform: scale(0.99); } .ds-st-row:focus-visible { outline: 2px solid var(--focus, #2c4bd6); outline-offset: 2px; } .ds-st-name { font-size: 19px; font-weight: 750; letter-spacing: -0.015em; line-height: 1.15; } .ds-st-when { display: block; margin-top: 1px; font-size: 13px; font-weight: 600; color: var(--ink-3, #5c6583); } .ds-chev { width: 22px; height: 22px; fill: none; stroke: var(--ink-3, #5c6583); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 320ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-st-row[aria-expanded='true'] .ds-chev { transform: rotate(180deg); } .ds-st-sum { margin: 6px 0 0; color: var(--ink-2, #48516f); line-height: 1.55; max-width: 56ch; }"
+    },
+    {
+      "name": "Service Row",
+      "kind": "card",
+      "refersTo": "service-row",
+      "description": "One course: provider, title, fare and meta chips, with a 48px save toggle that fills in the line colour when saved.",
+      "html": "<ul class=\"ds-svcs\" style=\"--line: var(--ai, #ffc857)\"><li class=\"ds-svc\"><button class=\"ds-svc-main\" type=\"button\"><span class=\"ds-svc-prov\">Kaggle Learn</span><span class=\"ds-svc-title\">Intro to Machine Learning</span><span class=\"ds-svc-meta\"><span class=\"ds-fare ds-fare-free\">Free</span><span class=\"ds-meta-chip\">About 3 hours</span></span></button><button class=\"ds-save\" type=\"button\" aria-pressed=\"true\" aria-label=\"Saved\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"/></svg></button></li><li class=\"ds-svc\"><button class=\"ds-svc-main\" type=\"button\"><span class=\"ds-svc-prov\">Microsoft Learn</span><span class=\"ds-svc-title\">Security Operations Analyst (SC-200)</span><span class=\"ds-svc-meta\"><span class=\"ds-fare ds-fare-half\">Free · paid exam</span></span></button><button class=\"ds-save\" type=\"button\" aria-pressed=\"false\" aria-label=\"Save\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"/></svg></button></li></ul>",
+      "css": ".ds-svcs { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; max-width: 680px; font-family: var(--font, Manrope, ui-sans-serif, system-ui, sans-serif); color: var(--ink, #0c1533); } .ds-svc { display: grid; grid-template-columns: 1fr 48px; align-items: stretch; border-radius: 14px; background: var(--surface, #ffffff); border: 1px solid var(--rule, rgba(12,21,51,0.12)); transition: border-color 160ms ease; } .ds-svc:hover { border-color: var(--rule-strong, rgba(12,21,51,0.22)); } .ds-svc-main { display: block; min-width: 0; padding: 12px 4px 12px 14px; border: 0; background: none; color: inherit; font: inherit; text-align: left; border-radius: 14px 0 0 14px; cursor: pointer; transition: background-color 160ms ease; } .ds-svc-main:active { background: var(--surface-2, #e9edf5); } .ds-svc-main:hover .ds-svc-title { text-decoration: underline; text-decoration-color: var(--rule-strong, rgba(12,21,51,0.22)); text-underline-offset: 0.22em; } .ds-svc-main:focus-visible, .ds-save:focus-visible { outline: 2px solid var(--focus, #2c4bd6); outline-offset: 2px; } .ds-svc-prov { display: block; font-size: 13px; font-weight: 650; color: var(--ink-3, #5c6583); } .ds-svc-title { display: block; margin-top: 1px; font-weight: 700; font-size: 16px; line-height: 1.3; letter-spacing: -0.01em; } .ds-svc-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; } .ds-fare, .ds-meta-chip { display: inline-flex; align-items: center; gap: 7px; height: 26px; padding: 0 10px; border-radius: 999px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.005em; white-space: nowrap; background: var(--surface-2, #e9edf5); color: var(--ink, #0c1533); } .ds-fare::before { content: ''; flex: none; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid currentColor; box-sizing: border-box; } .ds-fare-free { background: var(--free-bg, #dff3e7); color: var(--free-ink, #0c6535); } .ds-fare-free::before { background: currentColor; } .ds-fare-half::before { background: linear-gradient(90deg, currentColor 50%, transparent 50%); } .ds-meta-chip { background: transparent; font-weight: 650; color: var(--ink-2, #48516f); box-shadow: inset 0 0 0 1px var(--rule, rgba(12,21,51,0.12)); font-variant-numeric: tabular-nums; } .ds-save { display: grid; place-items: center; width: 48px; min-height: 48px; padding: 0; border: 0; background: none; border-radius: 0 14px 14px 0; color: var(--ink-3, #5c6583); cursor: pointer; transition: color 160ms ease; } .ds-save svg { width: 22px; height: 22px; fill: transparent; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform 360ms var(--spring, cubic-bezier(0.34, 1.2, 0.64, 1)), fill 160ms ease; } .ds-save:active svg { transform: scale(0.82); } .ds-save[aria-pressed='true'] { color: var(--line, var(--ink, #0c1533)); } .ds-save[aria-pressed='true'] svg { fill: currentColor; }"
+    },
+    {
+      "name": "Fare Chips",
+      "kind": "chip",
+      "refersTo": "fare-chip",
+      "description": "The six fare labels. The leading circle's fill says how much is free: full, half or empty; only Free is green.",
+      "html": "<div class=\"ds-fares\"><span class=\"ds-fc ds-fc-free\">Free</span><span class=\"ds-fc ds-fc-half\">Free · paid exam</span><span class=\"ds-fc ds-fc-half\">Free · no credential</span><span class=\"ds-fc ds-fc-half\">Partly free</span><span class=\"ds-fc\">Paid · aid available</span><span class=\"ds-fc ds-fc-paid\">Paid</span><span class=\"ds-fc ds-fc-tag\">Through your school</span></div>",
+      "css": ".ds-fares { display: flex; flex-wrap: wrap; gap: 6px; font-family: var(--font, Manrope, ui-sans-serif, system-ui, sans-serif); } .ds-fc { display: inline-flex; align-items: center; gap: 7px; height: 26px; padding: 0 10px; border-radius: 999px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.005em; white-space: nowrap; background: var(--surface-2, #e9edf5); color: var(--ink, #0c1533); } .ds-fc::before { content: ''; flex: none; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid currentColor; box-sizing: border-box; } .ds-fc-free { background: var(--free-bg, #dff3e7); color: var(--free-ink, #0c6535); } .ds-fc-free::before { background: currentColor; } .ds-fc-half::before { background: linear-gradient(90deg, currentColor 50%, transparent 50%); } .ds-fc-paid, .ds-fc-tag { background: transparent; color: var(--ink-2, #48516f); box-shadow: inset 0 0 0 1px var(--rule-strong, rgba(12,21,51,0.22)); } .ds-fc-tag::before { display: none; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary-ai",
+      "description": "The sheet's Open course action, filled with the lit colour of the line in scope, navy label, outbound arrow.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\" style=\"--line: var(--ai, #ffc857)\">Open course<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 7h10v10M7 17 17 7\"/></svg></a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 20px; border-radius: 999px; background: var(--line); color: #0b1433; font-family: var(--font, Manrope, ui-sans-serif, system-ui, sans-serif); font-weight: 750; font-size: 16px; text-decoration: none; white-space: nowrap; transition: transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), box-shadow 160ms ease; } .ds-btn-primary svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; } .ds-btn-primary:hover { box-shadow: 0 8px 20px -10px var(--line); } .ds-btn-primary:active { transform: scale(0.97); } .ds-btn-primary:focus-visible { outline: 2px solid var(--focus, #2c4bd6); outline-offset: 2px; }"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary pill on Pressed Paper; as the Save toggle its pressed state adds an inset ink ring and a filled bookmark.",
+      "html": "<div class=\"ds-row\"><button class=\"ds-btn-quiet\" type=\"button\" aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"/></svg><span>Save</span></button><button class=\"ds-btn-quiet\" type=\"button\" aria-pressed=\"true\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"/></svg><span>Saved</span></button></div>",
+      "css": ".ds-row { display: flex; gap: 10px; flex-wrap: wrap; } .ds-btn-quiet { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--surface-2, #e9edf5); color: var(--ink, #0c1533); font-family: var(--font, Manrope, ui-sans-serif, system-ui, sans-serif); font-weight: 750; font-size: 16px; cursor: pointer; transition: transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), background-color 160ms ease, box-shadow 160ms ease; } .ds-btn-quiet svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; } .ds-btn-quiet:hover { background: var(--rule-strong, rgba(12,21,51,0.22)); } .ds-btn-quiet:active { transform: scale(0.97); } .ds-btn-quiet:focus-visible { outline: 2px solid var(--focus, #2c4bd6); outline-offset: 2px; } .ds-btn-quiet[aria-pressed='true'] { box-shadow: inset 0 0 0 1.5px var(--ink, #0c1533); } .ds-btn-quiet[aria-pressed='true'] svg { fill: currentColor; }"
+    },
+    {
+      "name": "Tab Bar",
+      "kind": "nav",
+      "refersTo": "tab-bar",
+      "description": "Five destinations at the thumb. The active tab takes its line's printed ink and sits on a Pressed Paper pill that springs between tabs; Saved carries a tabular count.",
+      "html": "<nav class=\"ds-tabs\" aria-label=\"Sections\"><div class=\"ds-tabs-in\"><a class=\"ds-tab\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M21 9H3M21 15H3\"/></svg><span>Board</span></a><a class=\"ds-tab\" href=\"#\" aria-current=\"page\" style=\"--tab-ink: var(--cyber-ink, #c22f45)\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/></svg><span>Cyber</span></a><a class=\"ds-tab\" href=\"#\" style=\"--tab-ink: var(--ai-ink, #875800)\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 13h4M12 18h6a2 2 0 0 1 2 2v1M12 8h8M12 9a4.17 4.17 0 0 1-3 4M16 8V5a2 2 0 0 1 2-2M6 18a4 4 0 0 1-2-7.465M6.004 5.125a4 4 0 0 0-2.526 5.77M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518\"/></svg><span>AI / Data</span></a><a class=\"ds-tab\" href=\"#\" style=\"--tab-ink: var(--soft-ink, #00727a)\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m11 17 2 2a1 1 0 1 0 3-3\"/><path d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\"/><path d=\"m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8\"/></svg><span>Soft skills</span></a><a class=\"ds-tab\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"/></svg><span>Saved</span><span class=\"ds-tab-count\">3</span></a></div></nav>",
+      "css": ".ds-tabs { background: var(--bg, #f4f6fa); box-shadow: 0 -1px 0 var(--rule, rgba(12,21,51,0.12)); font-family: var(--font, Manrope, ui-sans-serif, system-ui, sans-serif); } .ds-tabs-in { display: grid; grid-template-columns: repeat(5, 1fr); height: 64px; max-width: 560px; margin: 0 auto; padding: 6px; box-sizing: border-box; } .ds-tab { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-width: 0; border-radius: 14px; color: var(--ink-3, #5c6583); font-size: 11.5px; font-weight: 700; letter-spacing: 0.005em; text-decoration: none; transition: color 200ms ease, background-color 200ms ease; } .ds-tab span:not(.ds-tab-count) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; } .ds-tab svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform 360ms var(--spring, cubic-bezier(0.34, 1.2, 0.64, 1)); } .ds-tab:active svg { transform: scale(0.86); } .ds-tab:focus-visible { outline: 2px solid var(--focus, #2c4bd6); outline-offset: 2px; } .ds-tab[aria-current='page'] { color: var(--tab-ink, var(--ink, #0c1533)); background: var(--surface-2, #e9edf5); } .ds-tab[aria-current='page'] svg { stroke-width: 2.2; } .ds-tab-count { position: absolute; top: 4px; left: calc(50% + 8px); min-width: 18px; height: 18px; padding: 0 5px; box-sizing: border-box; border-radius: 9px; display: grid; place-items: center; background: var(--ink, #0c1533); color: var(--bg, #f4f6fa); font-size: 11px; font-weight: 800; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Self-check",
+      "kind": "input",
+      "refersTo": "self-check",
+      "description": "The only form control: a paper row with a drawn checkbox that fills with ink and strokes its tick.",
+      "html": "<div class=\"ds-checks\"><label class=\"ds-check\"><input type=\"checkbox\" checked><span class=\"ds-box\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg></span><span>Do I enjoy doing this, not just reading about it?</span></label><label class=\"ds-check\"><input type=\"checkbox\"><span class=\"ds-box\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg></span><span>Are there real entry-level jobs for this?</span></label></div>",
+      "css": ".ds-checks { display: grid; gap: 8px; max-width: 680px; font-family: var(--font, Manrope, ui-sans-serif, system-ui, sans-serif); color: var(--ink, #0c1533); } .ds-check { display: grid; grid-template-columns: 26px 1fr; align-items: center; gap: 12px; min-height: 52px; padding: 10px 14px; border-radius: 14px; background: var(--surface, #ffffff); border: 1px solid var(--rule, rgba(12,21,51,0.12)); cursor: pointer; transition: transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-check:active { transform: scale(0.985); } .ds-check input { grid-area: 1 / 1; -webkit-appearance: none; appearance: none; width: 24px; height: 24px; margin: 0; border-radius: 7px; border: 1.5px solid var(--rule-strong, rgba(12,21,51,0.22)); background: transparent; cursor: pointer; transition: background-color 160ms ease, border-color 160ms ease; } .ds-check input:focus-visible { outline: 2px solid var(--focus, #2c4bd6); outline-offset: 2px; } .ds-check input:checked { background: var(--ink, #0c1533); border-color: var(--ink, #0c1533); } .ds-box { grid-area: 1 / 1; display: grid; place-items: center; width: 24px; height: 24px; pointer-events: none; } .ds-box svg { width: 16px; height: 16px; fill: none; stroke: var(--bg, #f4f6fa); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 24; stroke-dashoffset: 24; transition: stroke-dashoffset 260ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-check input:checked + .ds-box svg { stroke-dashoffset: 0; } .ds-check > span:last-child { grid-area: 1 / 2; }"
+    },
+    {
+      "name": "Undo Toast",
+      "kind": "custom",
+      "refersTo": "toast",
+      "description": "An ink slab above the tab bar confirming a save or removal, with Undo; dwells 3.6s.",
+      "html": "<div class=\"ds-toast\" role=\"status\"><span>Saved for later</span><button type=\"button\">Undo</button></div>",
+      "css": ".ds-toast { display: flex; align-items: center; gap: 12px; width: min(100%, 440px); min-height: 52px; padding: 6px 6px 6px 16px; box-sizing: border-box; border-radius: 16px; background: var(--ink, #0c1533); color: var(--bg, #f4f6fa); font-family: var(--font, Manrope, ui-sans-serif, system-ui, sans-serif); font-weight: 650; font-size: 15px; box-shadow: 0 12px 32px -12px rgba(6, 11, 31, 0.55); } .ds-toast span { flex: 1; min-width: 0; } .ds-toast button { min-height: 40px; padding: 0 14px; border: 0; border-radius: 12px; font: inherit; font-weight: 800; color: var(--bg, #f4f6fa); background: color-mix(in srgb, var(--bg, #f4f6fa) 14%, transparent); cursor: pointer; transition: transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-toast button:hover { background: color-mix(in srgb, var(--bg, #f4f6fa) 22%, transparent); } .ds-toast button:active { transform: scale(0.96); } .ds-toast button:focus-visible { outline: 2px solid var(--focus, #2c4bd6); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Lit Board, the Printed Timetable",
+    "overview": "The system is a railway station read on a phone. Its one lit object is the departures board: a deep navy sign with a faint LED dot field, where each destination glows in its own line's colour in a dot-matrix face, next to a live clock. Around it lies the printed timetable leaflet: white paper and navy ink by day, the same leaflet in pale ink on a near-black ground by night. A path is a line with stations, and the system draws everything from that geometry: rails, ringed station dots, a route chain for \"what you learn\", and a brand mark of three coloured dots on one rule.\n\nDensity is phone-first and calm. One 680px reading column, 56px between sections, rows divided by hairline rules instead of boxed in shadow. Colour is rationed by line: a path view speaks in its own line's colour and nothing else, and the only other chromatic voice is the green that says what is free. Motion follows the material it moves: the board lights up column by column in hard steps, as a sign does; things the thumb moves (the course sheet, the tab indicator) ride springs; everything else enters on a long ease-out; nothing loops once content is on screen.\n\nThe world was chosen against the category default of a gradient hero over a grid of course cards. Courses are services on a timetable, listed in stage order, never a card grid as page structure.",
+    "keyCharacteristics": [
+      "The lit sign is the only dark object on paper (the departures board, a line's platform sign, the \"Next line\" sign), navy in both themes.",
+      "Three line colours from the talk deck, each with a lit value for the sign and a printed ink value for paper.",
+      "Doto dot-matrix lettering on the sign only; Manrope for everything a student reads.",
+      "Flat paper surfaces separated by 1px rules; elevation reserved for the sign, the sheet and the toast.",
+      "Circles as the shape of the world: station dots, line dots, the fare glyph, the brand mark.",
+      "Springs for the hand, steps for the sign, ease-out for entries, nothing looping."
+    ],
+    "rules": [
+      {
+        "name": "The Lit and Printed Rule",
+        "body": "A line colour has two values. The lit value lives on the navy sign and as fills (passed station dots, the rail fill, list and group markers, the primary button behind navy text). Text and labels on paper always use the printed ink. Lit colour text on paper is forbidden.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Line in Scope Rule",
+        "body": "A path view, a course sheet and a saved group speak only in the line in scope: rail, station dots, group headings, the saved bookmark, the active tab and the primary button all read from it. Lines meet only where a sign lists departures: the board, the brand mark, and the \"Next line\" sign at the foot of a path.",
+        "section": "colors"
+      },
+      {
+        "name": "The Free Is Green Rule",
+        "body": "Green means free or confirmed. It marks the \"Free\" label and success states, and it is never a line colour or a decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sign Face Rule",
+        "body": "Doto appears only on the navy panel, always uppercase, always weight 800, always tracked open (+0.02em to +0.08em). It never sets body copy, paper headings, buttons or the tab bar.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Clock Rule",
+        "body": "Every number that times or counts (board times, the clock, station times, course counts, week numbers, the saved badge, plan progress) uses tabular figures.",
+        "section": "typography"
+      },
+      {
+        "name": "The Rules, Not Shadows Rule",
+        "body": "Paper surfaces separate with 1px rules and tonal steps. A paper card never takes a shadow, and never a border plus a wide soft shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Fill Means Free Rule",
+        "body": "Every fare label leads with an 8px circle whose fill says how much is free: full for \"Free\", half for \"Free · paid exam\", \"Free · no credential\" and \"Partly free\", empty for \"Paid · aid available\" and \"Paid\". The plain \"Paid\" label also drops its chip fill for an outline.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do give a new line both values before it ships: a lit colour that reads on Board Navy (the build's lowest pair, Signal Coral on Board Navy, is 7.3:1) and a printed ink at 4.5:1 or better on paper in both themes.",
+      "Do scope colour through the line in scope, so the rail, dots, group labels, saved state, active tab and primary button all change together.",
+      "Do set Doto only on the navy panel, uppercase, weight 800, tracked +0.02em to +0.08em.",
+      "Do label every course with one of the six fare labels and its glyph, and keep \"Free\" the only green chip.",
+      "Do separate paper rows with 1px rules and keep paper cards flat at 14px corners.",
+      "Do use tabular figures for every time, count and badge.",
+      "Do move what the hand moves on springs (the sheet, the tab pill), enter content on the ease-out cubic-bezier(0.23, 1, 0.32, 1), and light the board in steps, once per session.",
+      "Do keep targets at 44px or larger and theme the browser surfaces: 2px Signal Blue focus ring at a 2px offset, blue selection, blue caret, thin rule-coloured scrollbar on desktop.",
+      "Do respect reduced motion by resting every transition, removing the timetable marker and showing all stations as reached, while keeping colour and opacity cues."
+    ],
+    "donts": [
+      "Don't build a gradient hero over a grid of course cards; courses are rows on a timetable.",
+      "Don't set a lit line colour as text on paper; use its printed ink.",
+      "Don't mix line colours inside a path view, sheet or saved group; only departure signs list several lines.",
+      "Don't use green for anything but \"free\" and confirmations, and never as a line colour.",
+      "Don't invert the board panel for day mode; the sign stays lit and navy.",
+      "Don't set Doto on paper, in body copy, in buttons or in the tab bar.",
+      "Don't give a paper card a shadow, or stack a border under a wide soft shadow.",
+      "Don't put a small label or kicker above a heading; the heading carries its own weight.",
+      "Don't loop motion on content; the loading shimmer is the only loop and it ends when the data arrives.",
+      "Don't let the station metaphor rename navigation; the tabs read Board, Cyber, AI / Data, Soft skills, Saved."
+    ]
+  }
+}
