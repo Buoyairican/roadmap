@@ -10,14 +10,14 @@
   },
   "credentialTypes": [
     { "name": "Certificate of completion", "proves": "You finished a course." },
-    { "name": "Professional certificate", "proves": "You followed a structured programme." },
+    { "name": "Professional certificate", "proves": "You followed a structured program." },
     { "name": "Industry certification", "proves": "An official exam checked your skills." },
     { "name": "Digital badge", "proves": "Anyone can verify the achievement online." }
   ],
   "choose": {
     "line": "Don't follow a trend. Choose a direction you can stay with for 18 months.",
     "steps": [
-      { "name": "Know yourself", "text": "What do you enjoy: building, breaking, protecting or analysing? Note what you are already good at: networking, Linux, coding." },
+      { "name": "Know yourself", "text": "What do you enjoy: building, breaking, protecting or analyzing? Note what you are already good at: networking, Linux, coding." },
       { "name": "Explore first", "text": "Spend one or two weeks on free intro courses. If you lose track of time, that's your sign." },
       { "name": "Check the market", "text": "Read 10 entry-level job posts on LinkedIn or Rekrute. Note which certifications keep coming back, and local versus remote demand." },
       { "name": "Pick one and commit", "text": "Set a checkpoint in 3 months. Switching is allowed, just not every week." }
@@ -25,7 +25,7 @@
     "check": [
       "Do I enjoy doing this, not just reading about it?",
       "Are there real entry-level jobs for this?",
-      "Can I practise it with free resources and the laptop I have?"
+      "Can I practice it with free resources and the laptop I have?"
     ]
   },
   "myths": [
@@ -36,7 +36,7 @@
   ],
   "afterClick": [
     { "name": "Finish a course", "text": "Each platform gives you a certificate page with its own link." },
-    { "name": "Add it to LinkedIn", "text": "Under Licenses & certifications: the name, the issuing organisation and the credential URL. Put it next to the project where you used the skill." },
+    { "name": "Add it to LinkedIn", "text": "Under Licenses & certifications: the name, the issuing organization and the credential URL. Put it next to the project where you used the skill." },
     { "name": "Tonight: IBM SkillsBuild", "text": "One account, two badges: AI Fundamentals and Professional Skills. Sign up at home with Google or email (18+)." }
   ],
   "paths": [
@@ -55,7 +55,7 @@
           "when": "Months 0 to 6",
           "name": "Foundations",
           "summary": "Understand how systems, networks and attacks work before you touch advanced tools.",
-          "skills": ["Linux & Windows", "Networking", "Databases", "Python & Bash", "Security concepts", "Threats & defence", "Web security", "Cryptography"],
+          "skills": ["Linux & Windows", "Networking", "Databases", "Python & Bash", "Security concepts", "Threats & defense", "Web security", "Cryptography"],
           "groups": [
             { "title": "Free courses to start", "items": ["cisco-intro-cyber", "fortinet-fcf", "tryhackme-soc1", "alison-cyber"] },
             { "title": "Paid, but aid can make them free", "items": ["google-cyber", "ibm-cyber-analyst"] }
@@ -68,8 +68,8 @@
           "name": "Specialize",
           "summary": "Pick one of six tracks and go deep for six to twelve months. Then add a second skill.",
           "tracks": [
-            { "id": "soc", "area": "Defence", "name": "SOC / Blue Team", "line": "Detect and respond to attacks with SIEM, EDR and logs.", "resource": "sc-200" },
-            { "id": "pentest", "area": "Offence", "name": "Penetration testing", "line": "Hack systems ethically to find weaknesses before attackers do.", "resource": "portswigger" },
+            { "id": "soc", "area": "Defense", "name": "SOC / Blue Team", "line": "Detect and respond to attacks with SIEM, EDR and logs.", "resource": "sc-200" },
+            { "id": "pentest", "area": "Offense", "name": "Penetration testing", "line": "Hack systems ethically to find weaknesses before attackers do.", "resource": "portswigger" },
             { "id": "grc", "area": "Policy", "name": "GRC / Audit", "line": "Write policies, manage risk, prove compliance with standards.", "resource": "ibm-cyber-fluency" },
             { "id": "cloud", "area": "Infrastructure", "name": "Cloud security", "line": "Secure identities, configurations and workloads on AWS, Azure and GCP.", "resource": "aws-security" },
             { "id": "appsec", "area": "Code", "name": "AppSec", "line": "Find and fix vulnerabilities in code, APIs and web apps.", "resource": "owasp-top10" },
@@ -116,7 +116,7 @@
       "short": "AI / Data",
       "duration": "18 mo",
       "durationLong": "18 months",
-      "tagline": "Learn, practise, prove, specialize.",
+      "tagline": "Learn, practice, prove, specialize.",
       "intro": "You use AI every day. This line takes you from user to builder.",
       "stat": { "text": "Big data specialists and AI and machine-learning specialists are among the three fastest-growing jobs to 2030.", "source": "World Economic Forum, Future of Jobs Report 2025" },
       "roles": {
@@ -144,7 +144,7 @@
           "when": "Months 0 to 6",
           "name": "Foundations",
           "summary": "One language, not five. The maths. Real data, which is always dirty.",
-          "skills": ["Python", "Vectors & probability", "Statistics", "SQL", "pandas", "Visualisation"],
+          "skills": ["Python", "Vectors & probability", "Statistics", "SQL", "pandas", "Visualization"],
           "groups": [
             { "title": "Free course, free credential", "items": ["kaggle-python", "kaggle-pandas", "elements-of-ai", "cisco-data-analytics", "ibm-ai-fundamentals"] }
           ]
@@ -166,7 +166,7 @@
           "time": "M12+",
           "when": "Month 12 and after",
           "name": "Specialize",
-          "summary": "Credentials confirm what you practised. Then go deep in one direction.",
+          "summary": "Credentials confirm what you practiced. Then go deep in one direction.",
           "skills": ["Data analytics", "MLOps", "Language models", "Computer vision", "AI automation"],
           "groups": [
             { "title": "Build with AI", "items": ["anthropic-academy", "hf-agents", "google-genai", "n8n-academy"] },
@@ -179,7 +179,7 @@
         "who": "For a student who knows Python and never studied machine learning.",
         "weeks": [
           { "text": "pandas and data cleaning on Kaggle", "links": ["kaggle-pandas", "kaggle-data-cleaning"] },
-          { "text": "Statistics and visualisation", "links": ["kaggle-data-viz"] },
+          { "text": "Statistics and visualization", "links": ["kaggle-data-viz"] },
           { "text": "Kaggle Intro to Machine Learning, about 3 hours: your first model and first certificate", "links": ["kaggle-intro-ml"] },
           { "text": "One dataset from your field, one model, one GitHub README", "links": [] }
         ],
@@ -220,10 +220,10 @@
           ]
         },
         {
-          "id": "practise",
+          "id": "practice",
           "time": "Weekly",
           "when": "Every week",
-          "name": "Practise with people",
+          "name": "Practice with people",
           "summary": "Soft skills grow by doing: online with strangers, or here at ENSA.",
           "groups": [
             { "title": "Online", "items": ["soliya", "erasmus-ve", "un-volunteering"] }
@@ -262,7 +262,7 @@
       "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
       "fare": "free",
       "time": "About 6 hours",
-      "learn": ["Cyber threats", "How attacks work", "Protecting your own data", "Protecting an organisation"],
+      "learn": ["Cyber threats", "How attacks work", "Protecting your own data", "Protecting an organization"],
       "earn": "Finish the modules and the final quiz: a Cisco badge on Credly.",
       "bestFor": "Your very first course. No prerequisites."
     },
@@ -274,7 +274,7 @@
       "time": "A few days, self-paced",
       "learn": ["Threat landscape", "Security basics", "Network security", "Cloud basics"],
       "earn": "Complete the courses, then pass the FCF exam online. The badge is issued on Credly.",
-      "bestFor": "A vendor badge that recruiters recognise, early in your path.",
+      "bestFor": "A vendor badge that recruiters recognize, early in your path.",
       "note": "This replaced Fortinet's NSE 1, 2 and 3. The exam was listed as free in 2026; check before you book."
     },
     "tryhackme-soc1": {
@@ -367,7 +367,7 @@
       "learn": ["Access control", "Injection", "Insecure design", "Security misconfiguration"],
       "earn": "No credential. It is the reference list every AppSec interview expects you to know.",
       "bestFor": "Learning what to look for in code and APIs.",
-      "note": "Practise each item in PortSwigger's free labs."
+      "note": "Practice each item in PortSwigger's free labs."
     },
     "cyberdefenders": {
       "provider": "CyberDefenders",
@@ -438,7 +438,7 @@
       "title": "Data Cleaning",
       "url": "https://www.kaggle.com/learn/data-cleaning",
       "fare": "free",
-      "learn": ["Missing values", "Scaling and normalisation", "Parsing dates", "Character encodings", "Inconsistent entries"],
+      "learn": ["Missing values", "Scaling and normalization", "Parsing dates", "Character encodings", "Inconsistent entries"],
       "earn": "Finish the exercises for a Kaggle certificate.",
       "bestFor": "The part of the job nobody shows you: messy data."
     },
@@ -581,7 +581,7 @@
       "learn": ["Teamwork", "Presenting", "Problem solving"],
       "earn": "Complete the course for a free IBM badge.",
       "bestFor": "One account for this badge and AI Fundamentals.",
-      "note": "Search Professional Skills in the SkillsBuild catalogue."
+      "note": "Search Professional Skills in the SkillsBuild catalog."
     },
     "hp-life": {
       "provider": "HP LIFE",
@@ -599,10 +599,10 @@
       "url": "https://www.credly.com/org/cisco/badge/engaging-stakeholders-for-success",
       "fare": "free",
       "time": "About 3 hours",
-      "learn": ["Finding your stakeholders", "Prioritising them", "Working with clients, managers and users"],
+      "learn": ["Finding your stakeholders", "Prioritizing them", "Working with clients, managers and users"],
       "earn": "Complete the course for a Cisco badge on Credly.",
       "bestFor": "IT students who will work with clients and users.",
-      "note": "This link shows the badge. Find the course in the NetAcad catalogue."
+      "note": "This link shows the badge. Find the course in the NetAcad catalog."
     },
     "rice-communication": {
       "provider": "Rice University on Coursera",
@@ -630,8 +630,8 @@
       "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/virtual-exchanges",
       "tag": "Through your school",
       "learn": ["Online exchanges between students in Europe and partner countries", "Intercultural teamwork"],
-      "earn": "Universities and organisations run the projects; students join as participants.",
-      "bestFor": "Working with other cultures without travelling.",
+      "earn": "Universities and organizations run the projects; students join as participants.",
+      "bestFor": "Working with other cultures without traveling.",
       "note": "Morocco is in the South Mediterranean region. Ask ENSA's international relations office whether a project is open to you."
     },
     "un-volunteering": {

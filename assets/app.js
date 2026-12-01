@@ -254,7 +254,7 @@
       return '<li><a class="board-row" href="#/' + p.id + '" data-line="' + p.id + '" style="' + lineStyle(p.id) + '" aria-label="' + esc(label) + '">' +
         '<span class="br-time" aria-hidden="true">' + esc(p.duration) + '</span>' +
         '<span class="br-main" aria-hidden="true">' +
-          '<span class="br-dest"><span class="flap" data-text="' + esc(p.name) + '">' + esc(p.name) + '</span></span>' +
+          '<span class="br-dest"><span class="led">' + esc(p.name) + '</span></span>' +
           '<span class="br-via">Calling at ' + stops.map(esc).join(' · ') + '</span>' +
           '<span class="br-count">' + n + ' courses</span>' +
         '</span>' + ICON.chevR +
@@ -281,16 +281,16 @@
     var myths = DATA.myths.map(function (m, i) {
       return '<li class="myth" data-disclosure>' +
         '<button class="myth-btn" type="button" aria-expanded="false" aria-controls="myth-' + i + '">' +
-          '<span><span class="k">Myth</span><span class="m">' + esc(m.myth) + '</span></span>' + ICON.chevD +
+          '<span class="m">' + esc(m.myth) + '</span>' + ICON.chevD +
         '</button>' +
-        '<div class="reveal" id="myth-' + i + '"><div class="reveal-in"><div class="myth-real"><span class="k">Reality</span><p>' + esc(m.reality) + '</p></div></div></div>' +
+        '<div class="reveal" id="myth-' + i + '"><div class="reveal-in"><div class="myth-real"><p><span class="sr-only">Reality: </span>' + ICON.check + '<span>' + esc(m.reality) + '</span></p></div></div></div>' +
       '</li>';
     }).join('');
 
     return '' +
       '<section class="hero">' +
         '<h1 class="enter" id="page-h1" tabindex="-1"><span class="dim">Don’t collect certificates.</span> Build a path.</h1>' +
-        '<p class="enter" style="--d:60ms">Three roadmaps from the 2 December talk at ENSA Kénitra: ' + Object.keys(RES).length + ' courses and programmes, each labelled with what it really costs.</p>' +
+        '<p class="enter" style="--d:60ms">Three roadmaps from the 2 December talk at ENSA Kénitra: ' + Object.keys(RES).length + ' courses and programs, each labeled with what it really costs.</p>' +
       '</section>' +
       '<section class="panel board enter" style="--d:110ms" aria-labelledby="board-title">' +
         '<div class="board-head">' +
@@ -306,7 +306,7 @@
         '<h2 id="fares-h">Free doesn’t always mean free</h2>' +
         '<p class="section-lead">Every course here carries one of these labels, so you know what you will pay before you start.</p>' +
         '<ul class="fares">' + fares + '</ul>' +
-        '<p class="line-note"><strong>Before you enrol</strong>, check four things: the exam, who issues the credential, how anyone can verify it, and the total cost.</p>' +
+        '<p class="line-note"><strong>Before you enroll</strong>, check four things: the exam, who issues the credential, how anyone can verify it, and the total cost.</p>' +
       '</section>' +
 
       '<section class="section" aria-labelledby="types-h">' +
@@ -349,9 +349,9 @@
     tick();
     clockTimer = setInterval(tick, 15000);
 
-    if (!calm() && !session.get('bap:flapped')) {
-      session.set('bap:flapped', '1');
-      $$('.flap', view).forEach(function (el, i) { flap(el, el.getAttribute('data-text'), 260 + i * 110); });
+    if (!calm() && !session.get('bap:lit')) {
+      session.set('bap:lit', '1');
+      $$('.led', view).forEach(function (el, i) { ledWipe(el, 280 + i * 120); });
     }
 
     var checks = $$('[data-check]', view);
@@ -370,31 +370,14 @@
     checks.forEach(function (c) { c.addEventListener('change', onCheck); });
   }
 
-  /* Split-flap settle: letters cycle, then lock in from left to right. */
-  function flap(el, text, delay) {
-    var letters = 'ABCDEFGHIJKLMNOPRSTUVWY';
-    var start = performance.now() + delay;
-    var per = 34;
-    var lastStep = -1;
-    el.textContent = text.replace(/[^ /]/g, ' ');
-    var frame = function (now) {
-      var t = now - start;
-      if (t < 0) { requestAnimationFrame(frame); return; }
-      var step = Math.floor(t / 50);
-      var settled = Math.floor(t / per);
-      if (step !== lastStep) {
-        lastStep = step;
-        var out = '';
-        for (var i = 0; i < text.length; i++) {
-          var c = text[i];
-          out += (i < settled || c === ' ' || c === '/') ? c : letters[(Math.random() * letters.length) | 0];
-        }
-        el.textContent = out;
-      }
-      if (settled < text.length) requestAnimationFrame(frame);
-      else el.textContent = text;
-    };
-    requestAnimationFrame(frame);
+  /* A dot-matrix sign lights up column by column: one step per character cell. */
+  function ledWipe(el, delay) {
+    if (!el.animate) return;
+    var cells = Math.max(1, el.textContent.length);
+    el.animate(
+      [{ clipPath: 'inset(-2px 100% -2px 0)' }, { clipPath: 'inset(-2px 0 -2px 0)' }],
+      { duration: cells * 42, delay: delay, easing: 'steps(' + cells + ', end)', fill: 'backwards' }
+    );
   }
 
   /* ---------- Path (timetable) ---------- */
@@ -411,6 +394,12 @@
     if (p.stat) {
       html += '<figure class="stat enter" style="--d:100ms"><p>' + esc(p.stat.text) + '</p><cite>' + esc(p.stat.source) + '</cite></figure>';
     }
+
+    // The timetable comes first: it is what the student came for.
+    html += '<h2 class="tt-title" id="tt-h">Stations</h2>' +
+      '<div class="tt" id="tt"><span class="tt-rail" aria-hidden="true"></span><span class="tt-fill" aria-hidden="true"></span><span class="tt-train" aria-hidden="true"></span>' +
+      '<ol class="tt-list" aria-labelledby="tt-h">' + p.stations.map(function (s, i) { return station(p, s, i); }).join('') + '</ol></div>';
+
     if (p.roles) {
       html += '<section class="section" aria-labelledby="roles-h"><h2 id="roles-h">Three jobs, same data</h2>' +
         '<ul class="rows">' + p.roles.items.map(function (r) {
@@ -433,10 +422,6 @@
         '<p class="line-note">' + esc(p.five.source) + '</p></section>';
     }
 
-    html += '<h2 class="tt-title" id="tt-h">Stations</h2>' +
-      '<div class="tt" id="tt"><span class="tt-rail" aria-hidden="true"></span><span class="tt-fill" aria-hidden="true"></span><span class="tt-train" aria-hidden="true"></span>' +
-      '<ol class="tt-list" aria-labelledby="tt-h">' + p.stations.map(function (s, i) { return station(p, s, i); }).join('') + '</ol></div>';
-
     if (p.plan) html += planSection(p);
     if (p.payLess) {
       html += '<section class="section" aria-labelledby="pay-h"><h2 id="pay-h">Pay less for the paid ones</h2>' +
@@ -447,13 +432,13 @@
     if (p.famous) {
       html += '<section class="section" aria-labelledby="fam-h"><h2 id="fam-h">Five people, five soft skills</h2>' +
         '<ul class="rail" aria-label="Five examples">' + p.famous.items.map(function (f) {
-          return '<li class="person"><span class="skill">' + esc(f.skill) + '</span><h3>' + esc(f.name) + '</h3><span class="from">' + esc(f.from) + '</span><p>' + esc(f.text) + '</p></li>';
+          return '<li class="person"><h3>' + esc(f.skill) + '</h3><span class="from"><b>' + esc(f.name) + '</b> · ' + esc(f.from) + '</span><p>' + esc(f.text) + '</p></li>';
         }).join('') + '</ul>' +
         '<p class="closing">' + esc(p.famous.line) + '</p></section>';
     }
     if (p.maps && p.maps.length) {
       html += '<section class="section" aria-labelledby="maps-h"><h2 id="maps-h">The full map</h2>' +
-        '<p class="section-lead">Don’t memorise it. Use it as a checklist.</p>' +
+        '<p class="section-lead">Don’t memorize it. Use it as a checklist.</p>' +
         '<div class="links-list">' + p.maps.map(function (m) {
           return '<a class="ext" href="' + esc(m.url) + '" target="_blank" rel="noopener">' + esc(m.label) + ICON.ext + '</a>';
         }).join('') + '</div></section>';
@@ -477,7 +462,7 @@
     if (s.callout) inner += '<p class="callout"><strong>Accuracy can lie.</strong> ' + esc(s.callout) + '</p>';
     if (s.tracks) {
       inner += '<div class="group"><h4>Pick one track</h4><ul class="tracks">' + s.tracks.map(function (t) {
-        return '<li><button class="track" type="button" data-track="' + esc(t.id) + '" aria-haspopup="dialog"><span class="area">' + esc(t.area) + '</span><span class="name">' + esc(t.name) + '</span><span class="line">' + esc(t.line) + '</span></button></li>';
+        return '<li><button class="track" type="button" data-track="' + esc(t.id) + '" aria-haspopup="dialog"><span class="name">' + esc(t.name) + '</span><span class="line">' + esc(t.line) + '</span></button></li>';
       }).join('') + '</ul></div>';
     }
     (s.groups || []).forEach(function (g) {
