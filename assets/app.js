@@ -811,6 +811,7 @@
         returnFocus = o.from || doc.activeElement;
         root.classList.add('sheet-open');
         dlg.showModal();
+        resetScroll();
         measure();
         paint(H);
       } else {
@@ -906,6 +907,10 @@
     scrim.addEventListener('click', function () { api.close(); });
     closeBtn.addEventListener('click', function () { api.close(); });
     dlg.addEventListener('cancel', function (e) { e.preventDefault(); api.close(); });
+    // Belt and braces for browsers without overflow: clip: the sheet's outer box must
+    // never keep a scroll offset, or the panel sits above the bottom edge.
+    function resetScroll() { if (dlg.scrollTop || dlg.scrollLeft) { dlg.scrollTop = 0; dlg.scrollLeft = 0; } }
+    dlg.addEventListener('scroll', resetScroll);
     dlg.addEventListener('click', function (e) {
       var s = e.target.closest('[data-save]');
       if (s) toggleSave(s.getAttribute('data-save'), s);

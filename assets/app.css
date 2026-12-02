@@ -1296,19 +1296,24 @@ blockquote.quote footer { margin-top: 10px; font-size: 13px; font-weight: 650; c
   border: 0;
   background: transparent;
   color: var(--ink);
+  /* Never a scroll box: iOS Safari scrolls a hidden-overflow box to reveal a focused
+     control that is still below the screen, and the panel then lands too high. */
   overflow: hidden;
+  overflow: clip;
+  overscroll-behavior: contain;
 }
 .sheet::backdrop { background: transparent; }
 .sheet:not([open]) { display: none; }
 .sheet-scrim {
-  position: absolute;
+  position: fixed;
   inset: 0;
   background: var(--scrim);
   opacity: 0;
   will-change: opacity;
 }
 .sheet-panel {
-  position: absolute;
+  /* Pinned to the screen, so nothing that scrolls can lift it off the bottom edge. */
+  position: fixed;
   left: 0; right: 0; bottom: 0;
   display: flex;
   flex-direction: column;
