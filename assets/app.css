@@ -175,12 +175,28 @@ button, .tab, .chip, .board-row, .svc-main, .track, .sheet-grip {
 }
 svg { display: block; }
 img { max-width: 100%; }
+/* The ring follows each element's own corners. */
 :focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
-  border-radius: 6px;
 }
 .panel :focus-visible { outline-color: #9db0ff; }
+/* Cards and rows sit inside boxes that clip their edges (the folding stations, the
+   board), so their ring is drawn inside them, never cut off. */
+.board-row:focus-visible, .track:focus-visible, .myth-btn:focus-visible,
+.st-row:focus-visible, .next:focus-visible, .week-done:focus-visible { outline-offset: -3px; }
+.board-row:focus-visible { border-radius: 0; }
+/* A course card is one object: its ring wraps the whole card, bookmark included. */
+.svc-main:focus-visible { outline-offset: -3px; }
+.save:focus-visible { outline-offset: -6px; }
+@supports selector(:has(*)) {
+  .svc-main:focus-visible { outline: none; }
+  .svc:has(.svc-main:focus-visible) { border-color: var(--focus); box-shadow: inset 0 0 0 1px var(--focus); }
+}
+/* Touch and mouse users don't need rings: they appear again on the first key press.
+   Without this, iPhone Safari rings a course after its sheet closes and focus returns. */
+html[data-input="pointer"] :focus-visible { outline: none; }
+html[data-input="pointer"] .svc:has(.svc-main:focus-visible) { border-color: var(--rule); box-shadow: none; }
 [hidden] { display: none !important; }
 .sr-only {
   position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;

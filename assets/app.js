@@ -26,6 +26,14 @@
   };
   var haptic = function () { try { if (navigator.vibrate) navigator.vibrate(8); } catch (e) {} };
 
+  // Focus rings are for keyboard users. Note how the page is being driven so CSS can
+  // keep rings hidden for touch and mouse (focus still moves, for screen readers).
+  doc.addEventListener('pointerdown', function () { root.setAttribute('data-input', 'pointer'); }, { capture: true, passive: true });
+  doc.addEventListener('keydown', function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    root.setAttribute('data-input', 'keyboard');
+  }, true);
+
   var STROKE = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"';
   var ICON = {
     chevR: '<svg class="br-go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>',
@@ -541,11 +549,16 @@
         var y = Math.min(span, Math.max(0, window.innerHeight * 0.5 - rect.top - 12));
         fill.style.transform = 'scaleY(' + (y / span).toFixed(4) + ')';
         train.style.transform = 'translateY(' + (y - 7).toFixed(1) + 'px)';
-        train.style.opacity = y > 20 && y < span - 4 ? '1' : '0';
+        // Positions in the timetable box: the rail starts 12px down, each station dot's
+        // centre sits 16.5px below its row's top.
+        var trainC = 12 + y;
+        var nearStation = false;
         for (var i = 0; i < dots.length; i++) {
-          var dotY = dots[i].offsetTop + 16;
-          dots[i].classList.toggle('passed', y >= dotY - 12);
+          var dotC = dots[i].offsetTop + 16.5;
+          dots[i].classList.toggle('passed', trainC >= dotC - 2);
+          if (Math.abs(trainC - dotC) < 20) nearStation = true;   // the station itself marks the spot
         }
+        train.style.opacity = y > 20 && y < span - 4 && !nearStation ? '1' : '0';
       };
       var onScroll = function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
       window.addEventListener('scroll', onScroll, { passive: true });
