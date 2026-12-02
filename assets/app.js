@@ -722,41 +722,42 @@
       scrim.style.opacity = String(Math.max(0, Math.min(1, 1 - v / H)));
     };
 
-    // Apple-style spring: duration and bounce, integrated on rAF so it can be
-    // caught and retargeted mid-flight with its current velocity.
-    function spring(to, o) {
+    // The iOS sheet curve: steep start, soft landing, and it never passes its end
+    // point, so the panel slides up and stops exactly in place. CSS transitions run
+    // on the compositor and can be caught mid-flight (see stopAtCurrent).
+    var SHEET_CURVE = 'cubic-bezier(0.32, 0.72, 0, 1)';
+    function setTransition(ms, curve) {
+      var t = ms ? 'transform ' + ms + 'ms ' + curve : 'none';
+      panel.style.transition = t;
+      scrim.style.transition = ms ? 'opacity ' + ms + 'ms ease' : 'none';
+    }
+    function stopAtCurrent() {
+      if (!anim) return;
+      anim.cancel();
+      var m = new DOMMatrix(getComputedStyle(panel).transform);
+      setTransition(0);
+      paint(m.m42);
+    }
+    function slideTo(to, o) {
       o = o || {};
-      if (anim) anim.stop();
-      var duration = o.duration || 0.5;
-      var bounce = o.bounce || 0;
-      var k = Math.pow(2 * Math.PI / duration, 2);
-      var c = 4 * Math.PI * (1 - bounce) / duration;
-      var x = y;
-      var v = o.velocity || 0;
-      var last = performance.now();
-      var id = 0;
-      var stopped = false;
-      var step = function (now) {
-        if (stopped) return;
-        var dt = Math.min(0.034, (now - last) / 1000);
-        last = now;
-        for (var i = 0; i < 4; i++) {
-          var a = k * (to - x) - c * v;
-          v += a * dt / 4;
-          x += v * dt / 4;
-        }
-        paint(x);
-        if (Math.abs(to - x) < 0.4 && Math.abs(v) < 8) {
-          paint(to);
-          anim = null;
-          if (o.done) o.done();
-          return;
-        }
-        id = requestAnimationFrame(step);
+      stopAtCurrent();
+      var ms = o.ms || 500;
+      var finished = false;
+      var timer = 0;
+      var end = function (e) {
+        if (finished || (e && (e.target !== panel || e.propertyName !== 'transform'))) return;
+        finished = true;
+        clearTimeout(timer);
+        panel.removeEventListener('transitionend', end);
+        anim = null;
+        if (o.done) o.done();
       };
-      id = requestAnimationFrame(step);
-      anim = { stop: function () { stopped = true; cancelAnimationFrame(id); } };
-      return anim;
+      void panel.offsetHeight;                    // commit the start position first
+      setTransition(ms, o.curve || SHEET_CURVE);
+      panel.addEventListener('transitionend', end);
+      timer = setTimeout(end, ms + 120);          // no transitionend if nothing moved
+      anim = { cancel: function () { finished = true; clearTimeout(timer); panel.removeEventListener('transitionend', end); anim = null; } };
+      paint(to);
     }
 
     function fill(kind, id) {
@@ -803,30 +804,43 @@
       if (kind === 'res' && !RES[id]) return;
       if (kind === 'track' && !TRACK[id]) return;
       var wasOpen = api.isOpen;
+      var wasClosing = api.closing;
       fill(kind, id);
       api.key = kind + ':' + id;
       api.isOpen = true;
       api.closing = false;
-      if (!wasOpen) {
-        returnFocus = o.from || doc.activeElement;
-        root.classList.add('sheet-open');
-        dlg.showModal();
-        resetScroll();
-        measure();
-        paint(H);
-      } else {
-        measure();
-      }
       if (o.push) {
         var base = baseHash(current);
         var url = base + '?' + (kind === 'track' ? 't=' : 'r=') + encodeURIComponent(id);
         if (pushed) history.replaceState({ sheet: 1 }, '', url);
         else { history.pushState({ sheet: 1 }, '', url); pushed = true; }
       }
-      var title = $('#sheet-title');
-      if (title) title.focus({ preventScroll: true });
-      if (calm()) { paint(0); return; }
-      spring(0, { duration: 0.5, bounce: 0 });
+      // Focus moves in only once the panel is on screen: Safari scrolls to bring a
+      // focused element into view, and an element still below the screen is exactly
+      // what made the sheet overshoot.
+      var arrive = function () {
+        panel.inert = false;
+        resetScroll();
+        var title = $('#sheet-title');
+        if (title) title.focus({ preventScroll: true });
+      };
+      if (wasOpen && !wasClosing) { measure(); arrive(); return; }
+      if (wasOpen && wasClosing) {                // caught on its way down: slide back up from where it is
+        measure();
+        slideTo(0, { ms: 400, done: arrive });
+        return;
+      }
+
+      returnFocus = o.from || doc.activeElement;
+      root.classList.add('sheet-open');
+      panel.inert = true;                         // nothing inside can take focus while it slides in
+      setTransition(0);
+      dlg.showModal();
+      resetScroll();
+      measure();
+      paint(H);
+      if (calm()) { paint(0); arrive(); return; }
+      slideTo(0, { ms: 500, done: arrive });
     };
 
     api.close = function (o) {
@@ -834,7 +848,9 @@
       if (!api.isOpen || (api.closing && !o.instant)) return;
       api.closing = true;
       var finish = function () {
-        if (anim) { anim.stop(); anim = null; }
+        if (anim) anim.cancel();
+        setTransition(0);
+        panel.inert = false;
         dlg.close();
         root.classList.remove('sheet-open');
         api.isOpen = false;
@@ -852,7 +868,12 @@
         pushed = false;
       }
       if (o.instant || calm()) { finish(); return; }
-      spring(height() + 24, { duration: 0.34, bounce: 0, velocity: o.velocity || 0, done: finish });
+      stopAtCurrent();
+      // A fling leaves at the finger's speed; a tap on close or the backdrop takes 300ms.
+      var left = Math.max(0, H + 24 - y);
+      var v = o.velocity || 0;                    // px per second
+      var ms = v > 0 ? Math.max(160, Math.min(300, (left / v) * 1000 * 1.6)) : 300;
+      slideTo(H + 24, { ms: Math.round(ms), curve: 'cubic-bezier(0.32, 0.72, 0, 1)', done: finish });
     };
 
     // Dragging: the panel tracks the finger 1:1, then a spring takes over.
@@ -860,7 +881,8 @@
     var onDown = function (e) {
       if (e.button !== 0 || drag) return;
       if (e.target.closest('button, a')) return;
-      if (anim) { anim.stop(); anim = null; }
+      stopAtCurrent();
+      setTransition(0);
       measure();
       drag = { id: e.pointerId, startY: e.clientY, startPos: y, lastY: e.clientY, lastT: performance.now(), v: 0, moved: false };
       try { e.currentTarget.setPointerCapture(e.pointerId); } catch (err) {}
@@ -870,7 +892,7 @@
       var now = performance.now();
       var dy = e.clientY - drag.startY;
       var next = drag.startPos + dy;
-      if (next < 0) next = next * 0.2;           // rubber-band above the resting point
+      if (next < 0) next = 0;                     // the sheet never rises above its place
       if (Math.abs(dy) > 3) drag.moved = true;
       var dt = Math.max(1, now - drag.lastT);
       drag.v = 0.8 * ((e.clientY - drag.lastY) / dt) + 0.2 * drag.v;
@@ -891,7 +913,7 @@
       if (y > h * 0.35 || v > 0.5) {
         api.close({ velocity: v * 1000 });
       } else {
-        spring(0, { duration: 0.42, bounce: 0.18, velocity: v * 1000 });
+        slideTo(0, { ms: 320 });                  // settle back down, no bounce
       }
     };
     [grip, body].forEach(function (el) {
